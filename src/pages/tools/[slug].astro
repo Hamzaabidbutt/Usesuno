@@ -1,21 +1,20 @@
 ---
 import Base from '../../layouts/Base.astro';
+import ToolCard from '../../components/ToolCard.astro';
+import groups from '../../data/tool-groups.js';
 import tools from '../../data/tools.json';
-export function getStaticPaths(){ return tools.map(t=>({params:{slug:t.slug},props:{tool:t}})); }
-const { tool } = Astro.props;
-const related = tools.filter(t=>t.slug!==tool.slug && t.cat===tool.cat).slice(0,6);
-const jsonLd={"@context":"https://schema.org","@type":"WebApplication","name":tool.name,"applicationCategory":"MultimediaApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}};
+export function getStaticPaths(){return tools.map(tool=>({params:{slug:tool.slug},props:{tool}}))}
+const {tool}=Astro.props;
+const base=import.meta.env.BASE_URL.replace(/\/$/,'');
+const group=groups.find(g=>g.tools.some(t=>t.slug===tool.slug));
+const related=group.tools.filter(t=>t.slug!==tool.slug).slice(0,4);
+const schemas=[{'@context':'https://schema.org','@type':'WebApplication',name:tool.name,description:tool.blurb,applicationCategory:'MultimediaApplication',operatingSystem:'Web',offers:{'@type':'Offer',price:'0',priceCurrency:'USD'}},{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:new URL(base+'/',Astro.site).href},{'@type':'ListItem',position:2,name:'Tools',item:new URL(base+'/tools',Astro.site).href},{'@type':'ListItem',position:3,name:tool.name,item:new URL(base+'/tools/'+tool.slug+'/',Astro.site).href}]}];
 ---
-<Base title={tool.title} description={tool.desc} path={`/tools/${tool.slug}/`} jsonLd={jsonLd}>
-<p class="breadcrumb"><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/`}>Home</a> / <a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/tools`}>Tools</a> / {tool.name}</p>
-<h1>{tool.name}</h1>
-<div class="quick"><b>Quick answer:</b> {tool.quick}</div>
-<div class="card" id="tool" data-type={tool.type} data-name={tool.name}></div>
-{tool.sections.map(s=><section><h2>{s.h}</h2>{s.paras.map(par=><p>{par}</p>)}</section>)}
-<section><h2>Frequently asked questions</h2>
-{tool.faq.map(f=><details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}</section>
-{related.length>0 && <section><h2>Related tools</h2><div class="grid">
-{related.map(r=><div class="card"><h3><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/tools/${r.slug}/`}>{r.name}</a></h3><p>{r.blurb}</p></div>)}
-</div></section>}
+<Base title={tool.title} description={tool.desc} path={'/tools/'+tool.slug+'/'} jsonLd={schemas}>
+<p class="breadcrumb"><a href={base+'/tools'}>← All tools</a></p>
+<header class="page-head" style="margin-top:44px"><span class="eyebrow">{group.hubName}</span><h1>{tool.name}</h1><p class="lede">{tool.blurb}</p><p class="small">{group.key==='inspect'?'Inspect metadata you provide and audio from your own device.':'Process input in your browser without uploading files.'} · <a href={base+'/tools'}>Browse more tools</a></p></header>
+<div class="card tool-panel" id="tool" data-type={tool.type} data-name={tool.name} data-slug={tool.slug}><noscript>Enable JavaScript to use the browser tool.</noscript></div>
+<div class="tool-article">{tool.sections.map(s=><section><h2>{s.h}</h2>{s.paras.map(par=><p>{par}</p>)}</section>)}<section><h2>Frequently asked questions</h2>{tool.faq.map(f=><details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}</section></div>
+{related.length>0&&<section class="section-block"><span class="eyebrow">Keep working</span><h2>Related tools</h2><div class="tools-grid">{related.map(t=><ToolCard tool={t} group={group.key}/>)}</div></section>}
 <script>import '../../scripts/tools.js';</script>
 </Base>

@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/</loc></url>
+<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools</loc></url>
+<url><loc>https://hamzaabidbutt.github.io/Usesuno/styles</loc></url>
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/guide/</loc></url>
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/guide/learn/what-is-a-prompt/</loc></url>
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/guide/learn/prompt-anatomy/</loc></url>
@@ -109,19 +111,6 @@
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/guide/limits/</loc></url>
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/guide/troubleshooting/</loc></url>
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/guide/faq/</loc></url>
-<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools</loc></url>
-<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/lyrics-mv/</loc></url>
-<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/builder/</loc></url>
-<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/diff/</loc></url>
-<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/profile-downloader/</loc></url>
-<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/parser/</loc></url>
-<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/formatter/</loc></url>
-<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/timing/</loc></url>
-<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/cleaner/</loc></url>
-<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/exclude/</loc></url>
-<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/random/</loc></url>
-<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/normalize/</loc></url>
-<url><loc>https://hamzaabidbutt.github.io/Usesuno/styles</loc></url>
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/features</loc></url>
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/extensions/</loc></url>
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/extensions/suno-prompt-manager/</loc></url>
@@ -147,6 +136,22 @@
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/articles/suno-production-space-width-tone/</loc></url>
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/articles/troubleshoot-weak-suno-song-results/</loc></url>
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/articles/how-to-use-usesuno-mv-studio/</loc></url>
+<url><loc>https://hamzaabidbutt.github.io/Usesuno/research/</loc></url>
+<url><loc>https://hamzaabidbutt.github.io/Usesuno/research/suno-audio-download-report/</loc></url>
+<url><loc>https://hamzaabidbutt.github.io/Usesuno/articles/make-suno-playlist-public-and-download/</loc></url>
+<url><loc>https://hamzaabidbutt.github.io/Usesuno/privacy</loc></url>
+<url><loc>https://hamzaabidbutt.github.io/Usesuno/terms</loc></url>
+<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/lyrics-mv/</loc></url>
+<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/builder/</loc></url>
+<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/diff/</loc></url>
+<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/profile-downloader/</loc></url>
+<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/parser/</loc></url>
+<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/formatter/</loc></url>
+<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/timing/</loc></url>
+<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/normalize/</loc></url>
+<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/exclude/</loc></url>
+<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/random/</loc></url>
+<url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/cleaner/</loc></url>
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/lyrics-timestamp/</loc></url>
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/mp3-tag-editor/</loc></url>
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/tap-bpm/</loc></url>
@@ -172,7 +177,4 @@
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/canvas-video-maker/</loc></url>
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/rhyme-syllable-checker/</loc></url>
 <url><loc>https://hamzaabidbutt.github.io/Usesuno/tools/lyrics-tag-remover/</loc></url>
-<url><loc>https://hamzaabidbutt.github.io/Usesuno/research/</loc></url>
-<url><loc>https://hamzaabidbutt.github.io/Usesuno/research/suno-audio-download-report/</loc></url>
-<url><loc>https://hamzaabidbutt.github.io/Usesuno/articles/make-suno-playlist-public-and-download/</loc></url>
 </urlset>

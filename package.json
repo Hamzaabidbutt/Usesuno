@@ -1,1 +1,1 @@
-{"name":"usesuno","version":"1.0.0","type":"module","scripts":{"dev":"astro dev","build":"astro build","preview":"astro preview"},"dependencies":{"astro":"^5.0.0","lamejs":"^1.2.1"}}
+{"name":"usesuno","version":"1.0.0","type":"module","scripts":{"dev":"astro dev","build":"astro build","preview":"astro preview"},"dependencies":{"@fontsource-variable/outfit":"^6.0.1","astro":"^5.0.0","lamejs":"^1.2.1"}}
