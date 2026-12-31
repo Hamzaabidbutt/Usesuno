@@ -124,14 +124,16 @@ export function render(r, out) {
     const text = [r.file.name, 'Length ' + time(r.buffer.duration), 'Tempo ' + (r.tempo || 'unclear'), 'Key ' + (r.key ? r.key.label + ' (' + r.key.code + ')' : 'unclear'), ...r.checks.map(c => c.name + ': ' + c.detail)].join('\n');
     try { await navigator.clipboard.writeText(text); copy.textContent = 'Report copied'; } catch { copy.textContent = 'Copy did not work here'; }
   };
-  actions.append(copy);
+  const plan = el('button', 'btn ghost', 'Plan a song with this shape'); plan.type = 'button';
+  plan.onclick = async () => { try { await stash(r.file, 'blueprint'); } catch { /* the page opens either way */ } location.href = r.base + '/blueprint/'; };
+  actions.append(copy, plan);
   out.append(stats, list, actions, el('p', 'dz-note', 'Tempo, key and loudness are estimates from your browser, not a mastering meter.'));
 }
 
 export function mount(root) {
   const base = root.dataset.base || '';
   const input = root.querySelector('input[type=file]'), canvas = root.querySelector('canvas');
-  const status = root.querySelector('[data-status]'), out = root.querySelector('[data-out]'), zone = root.querySelector('.deck');
+  const status = root.querySelector('[data-status]'), out = root.querySelector('[data-out]'), zone = root;
   let turn = 0;
   const load = async file => {
     const mine = ++turn;

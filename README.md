@@ -15,6 +15,7 @@ The default build targets the existing GitHub Pages project path `/Usesuno`; the
 ## Studio features
 
 - Song check (`/song-check/`): tempo, key, loudness, peak, clipping, silence and top-end read from one file, with a fix button per issue.
+- Song blueprint (`/blueprint/`): genre preset or a measured reference file gives a Style line, exclude list, tagged lyric sheet and section timeline.
 - Practice files and drop areas on every file tool; an exported file can be sent straight to the next tool (kept in IndexedDB for at most ten minutes).
 - Ctrl+K finder, and a service worker so visited pages open offline.
 - Page text lives in `src/data/pages.json` and `src/data/tools.json`. Facts about Suno are dated December 31, 2026 and need rechecking when Suno changes.

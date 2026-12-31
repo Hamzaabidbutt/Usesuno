@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+const faq=[['Does the reference file give me the same song?','No. Only its tempo, key and how loud each stretch is are read. No melody, lyrics or sound is copied into your prompt.'],['Can I type an artist and song instead?','Not here. This page measures a file you have the right to use, in your browser, and does not keep a catalogue of other people\u2019s songs.'],['Will Suno follow the bar counts?','Not exactly. The timeline is a writing plan; the tags in the lyric box steer the order of sections, and Suno decides the lengths.'],['Is the key always right?','It is an estimate. If the reference sounds different to you, type your own key and tempo over it.']];
+---
+<Base title="Suno song blueprint: style, structure and lyric sheet | UseSuno" description="Pick a genre or drop a reference track and get a Style prompt, exclude list, tagged lyric sheet and section timeline for Suno. Free, in your browser." path="/blueprint/" jsonLd={[{'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(f=>({'@type':'Question',name:f[0],acceptedAnswer:{'@type':'Answer',text:f[1]}}))}]}>
+<h1>Song blueprint</h1>
+<p class="lede">Plan the whole song before you spend a credit: a Style line, what to leave out, a tagged lyric sheet and a map of the sections.</p>
+<div id="blueprint" class="card tool-panel" data-family="prompt">
+  <div class="row">
+    <div><label for="bp-genre">Genre</label><select id="bp-genre" data-genre></select></div>
+    <div><label for="bp-voice">Voice</label><select id="bp-voice" data-voice><option value="any">Let the genre decide</option><option value="female">Female</option><option value="male">Male</option><option value="duet">Duet</option><option value="instrumental">Instrumental</option></select></div>
+    <div><label for="bp-mood">Mood</label><select id="bp-mood" data-mood><option value="">No mood word</option><option>Hopeful</option><option>Bittersweet</option><option>Dark</option><option>Joyful</option><option>Tender</option><option>Restless</option><option>Triumphant</option></select></div>
+  </div>
+  <div class="row">
+    <div><label for="bp-bpm">Tempo (BPM)</label><input id="bp-bpm" data-bpm type="number" min="40" max="220"></div>
+    <div><label for="bp-key">Key</label><input id="bp-key" data-key type="text"></div>
+    <div><label for="bp-theme">What is the song about?</label><input id="bp-theme" data-theme type="text" placeholder="the last bus home"></div>
+  </div>
+  <div class="dropzone bp-ref">
+    <p class="dz-title">Match the shape of a reference track (optional)</p>
+    <div class="dz-actions"><button type="button" class="btn ghost" data-pick>Choose a file</button></div>
+    <p class="dz-note" data-status role="status"></p>
+    <input type="file" class="dz-input" data-file accept="audio/*,.mp3,.wav,.m4a,.flac,.ogg" aria-label="Reference track">
+  </div>
+  <p class="small" data-length></p>
+  <ol class="timeline" data-timeline></ol>
+  <label for="bp-style">Style <span class="small" data-count></span></label>
+  <textarea id="bp-style" data-style rows="4"></textarea>
+  <p class="bp-actions"><button type="button" class="btn" data-copy="style">Copy Style</button></p>
+  <label for="bp-exclude">Exclude</label>
+  <input id="bp-exclude" data-exclude type="text">
+  <p class="bp-actions"><button type="button" class="btn ghost" data-copy="exclude">Copy Exclude</button></p>
+  <label for="bp-lyrics">Lyric sheet</label>
+  <p class="small" data-about></p>
+  <textarea id="bp-lyrics" data-lyrics rows="16"></textarea>
+  <p class="bp-actions"><button type="button" class="btn" data-copy="lyrics">Copy lyric sheet</button> <a class="btn ghost" href="https://suno.com/create" target="_blank" rel="noopener">Open Suno</a></p>
+  <p class="small" data-settings></p>
+</div>
+<div class="article"><h2>Questions</h2>{faq.map(f=><details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}</div>
+<script>
+  import { mount } from '../scripts/blueprint.js';
+  const root = document.querySelector('#blueprint');
+  if (root) mount(root);
+</script>
+</Base>

@@ -16,7 +16,7 @@ const schemas=[{'@context':'https://schema.org','@type':'WebSite',name:'UseSuno'
 <div>
 <h1>Finish the songs you make with Suno</h1>
 <p class="lede">Drop a track to see what is wrong with it, fix it, add timed lyrics and turn it into a video. Everything runs on your own device, free and without an account.</p>
-<div class="dz-actions"><a class="btn" href={u('/tools')}>See all 36 tools</a><a class="btn ghost" href={u('/tools/builder/')}>Build a Style prompt</a></div>
+<div class="dz-actions"><a class="btn" href={u('/tools')}>See all 36 tools</a><a class="btn ghost" href={u('/blueprint/')}>Plan a song</a></div>
 </div>
 <SongDeck />
 </section>
@@ -27,7 +27,7 @@ const schemas=[{'@context':'https://schema.org','@type':'WebSite',name:'UseSuno'
 <section>
 <h2>From an idea to a finished release</h2>
 <ol class="flow">
-<li><h3>Write the brief</h3><p>Shape the Style text in the <a href={u('/tools/builder/')}>Prompt Builder</a> and mark sections with the <a href={u('/tools/formatter/')}>tag helper</a>.</p></li>
+<li><h3>Plan the song</h3><p>Get a <a href={u('/blueprint/')}>blueprint</a> with a Style line and section map, or fine-tune it in the <a href={u('/tools/builder/')}>Prompt Builder</a>.</p></li>
 <li><h3>Check the take</h3><p>Run <a href={u('/song-check/')}>Song check</a> on your download to catch level, silence and clipping problems.</p></li>
 <li><h3>Fix and tag it</h3><p><a href={u('/tools/audio-trimmer/')}>Trim</a>, <a href={u('/tools/audio-normalizer/')}>set the loudness</a> and <a href={u('/tools/mp3-tag-editor/')}>add your tags</a>. Each result can go straight to the next tool.</p></li>
 <li><h3>Show it</h3><p><a href={u('/tools/lyrics-timestamp/')}>Time the lyrics</a>, make a <a href={u('/tools/lyrics-mv/')}>lyric video</a> and size your <a href={u('/tools/cover-art-resizer/')}>cover art</a>.</p></li>
