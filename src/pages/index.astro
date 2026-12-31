@@ -7,34 +7,34 @@ const featured = tools.slice(0,9);
 <p class="tag">Independent · Not affiliated with Suno, Inc.</p>
 <h1>Make better songs with Suno AI</h1>
 <p class="lede">Original prompt guides, a copy-ready style library and 36 free tools that run entirely in your browser — from your first style prompt to a release-ready file.</p>
-<div class="quick"><b>Quick answer:</b> Start with the <a href="/guide/getting-started/">getting-started guide</a>, build a prompt with the <a href="/tools/builder/">prompt builder</a>, then finish your track with the <a href="/tools">lyrics and audio tools</a>. Everything here is free and nothing you load is uploaded.</div>
-<p class="row" style="max-width:560px"><a class="btn" href="/tools/builder/">Build a prompt</a><a class="btn ghost" href="/styles">Browse styles</a><a class="btn ghost" href="/guide/">Read the guide</a></p>
+<div class="quick"><b>Quick answer:</b> Start with the <a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/guide/getting-started/`}>getting-started guide</a>, build a prompt with the <a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/tools/builder/`}>prompt builder</a>, then finish your track with the <a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/tools`}>lyrics and audio tools</a>. Everything here is free and nothing you load is uploaded.</div>
+<p class="row" style="max-width:560px"><a class="btn" href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/tools/builder/`}>Build a prompt</a><a class="btn ghost" href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/styles`}>Browse styles</a><a class="btn ghost" href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/guide/`}>Read the guide</a></p>
 
 <h2>Learn prompting, step by step</h2>
 <p>Our guide teaches the whole craft in order: what a prompt is, how genre, vocals, instruments, mood and production fit together, and how to test changes one at a time so every generation teaches you something.</p>
 <div class="grid">
-<div class="card"><h3><a href="/guide/learn/what-is-a-prompt/">What is a prompt?</a></h3><p>The five working parts of a style prompt, explained plainly.</p></div>
-<div class="card"><h3><a href="/guide/genre/">Genre guides</a></h3><p>Pop, hip hop, electronic, rock, jazz, folk and more — with recipes.</p></div>
-<div class="card"><h3><a href="/guide/lyrics/">Lyrics & structure</a></h3><p>Section tags, chorus lift and writing words the model can sing.</p></div>
-<div class="card"><h3><a href="/guide/troubleshooting/">Troubleshooting</a></h3><p>Fix weak choruses, muddy mixes and vocals that miss the brief.</p></div>
+<div class="card"><h3><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/guide/learn/what-is-a-prompt/`}>What is a prompt?</a></h3><p>The five working parts of a style prompt, explained plainly.</p></div>
+<div class="card"><h3><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/guide/genre/`}>Genre guides</a></h3><p>Pop, hip hop, electronic, rock, jazz, folk and more — with recipes.</p></div>
+<div class="card"><h3><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/guide/lyrics/`}>Lyrics & structure</a></h3><p>Section tags, chorus lift and writing words the model can sing.</p></div>
+<div class="card"><h3><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/guide/troubleshooting/`}>Troubleshooting</a></h3><p>Fix weak choruses, muddy mixes and vocals that miss the brief.</p></div>
 </div>
 
 <h2>Free tools, no uploads</h2>
 <p>Every tool runs locally in your browser. Your songs and lyrics never leave your device.</p>
 <div class="grid">
-{featured.map(t=><div class="card"><span class="tag">{t.cat}</span><h3><a href={`/tools/${t.slug}/`}>{t.name}</a></h3><p>{t.blurb}</p></div>)}
+{featured.map(t=><div class="card"><span class="tag">{t.cat}</span><h3><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/tools/${t.slug}/`}>{t.name}</a></h3><p>{t.blurb}</p></div>)}
 </div>
-<p><a class="btn ghost" href="/tools">See all 36 tools</a></p>
+<p><a class="btn ghost" href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/tools`}>See all 36 tools</a></p>
 
 <h2>Style library</h2>
 <p>Searchable, copy-ready style prompts across dozens of genres. Copy one, add your lyric, generate twice, and change one phrase at a time.</p>
-<p><a class="btn" href="/styles">Open the style library</a></p>
+<p><a class="btn" href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/styles`}>Open the style library</a></p>
 
 <h2>Articles & research</h2>
 <div class="grid">
-<div class="card"><h3><a href="/articles/how-to-download-a-suno-song/">Download a Suno song</a></h3><p>Step-by-step, from your own library, with backup habits that save songs.</p></div>
-<div class="card"><h3><a href="/articles/practical-suno-prompt-workflow/">A practical prompt workflow</a></h3><p>The test-and-note routine behind consistently better generations.</p></div>
-<div class="card"><h3><a href="/research/">Research</a></h3><p>Our own small tests on prompting and downloads, reported honestly.</p></div>
-<div class="card"><h3><a href="/lab/">The Lab</a></h3><p>Controlled eight-generation experiments on single prompt variables.</p></div>
+<div class="card"><h3><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/articles/how-to-download-a-suno-song/`}>Download a Suno song</a></h3><p>Step-by-step, from your own library, with backup habits that save songs.</p></div>
+<div class="card"><h3><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/articles/practical-suno-prompt-workflow/`}>A practical prompt workflow</a></h3><p>The test-and-note routine behind consistently better generations.</p></div>
+<div class="card"><h3><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/research/`}>Research</a></h3><p>Our own small tests on prompting and downloads, reported honestly.</p></div>
+<div class="card"><h3><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/lab/`}>The Lab</a></h3><p>Controlled eight-generation experiments on single prompt variables.</p></div>
 </div>
 </Base>

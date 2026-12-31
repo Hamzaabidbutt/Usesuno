@@ -9,7 +9,7 @@ const related = pages.filter(p=>p.path!==page.path && p.path.split('/')[1]===pag
 const jsonLd = page.faq ? {"@context":"https://schema.org","@type":"FAQPage","mainEntity":page.faq.map(f=>({"@type":"Question","name":f[0],"acceptedAnswer":{"@type":"Answer","text":f[1]}}))} : undefined;
 ---
 <Base title={page.title} description={page.desc} path={page.path} jsonLd={jsonLd}>
-<p class="breadcrumb"><a href="/">Home</a> / {page.path.split('/').filter(Boolean).join(' / ')}</p>
+<p class="breadcrumb"><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/`}>Home</a> / {page.path.split('/').filter(Boolean).join(' / ')}</p>
 <h1>{page.h1}</h1>
 <div class="quick"><b>Quick answer:</b> {page.quick}</div>
 {page.path==='/contact' && (
@@ -31,7 +31,7 @@ const jsonLd = page.faq ? {"@context":"https://schema.org","@type":"FAQPage","ma
 {page.faq && <section><h2>Frequently asked questions</h2>
 {page.faq.map(f=><details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}</section>}
 {related.length>0 && <section><h2>Keep exploring</h2><div class="grid">
-{related.map(r=><div class="card"><h3><a href={r.path}>{r.h1}</a></h3><p>{r.desc}</p></div>)}
+{related.map(r=><div class="card"><h3><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}${r.path}`}>{r.h1}</a></h3><p>{r.desc}</p></div>)}
 </div></section>}
 <script>document.querySelectorAll('.copybtn').forEach(b=>b.addEventListener('click',async()=>{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied';setTimeout(()=>b.textContent='Copy prompt',1500)}))</script>
 </Base>

@@ -1,6 +1,6 @@
 ---
 const { title, description, path = '/', jsonLd } = Astro.props;
-const canonical = 'https://usesuno.com' + path;
+const canonical = new URL(import.meta.env.BASE_URL.replace(/\/$/,'') + path, Astro.site).href;
 ---
 <!doctype html>
 <html lang="en">
@@ -15,7 +15,7 @@ const canonical = 'https://usesuno.com' + path;
 <meta property="og:type" content="website" />
 <meta property="og:url" content={canonical} />
 <meta name="twitter:card" content="summary" />
-<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/favicon.svg`} type="image/svg+xml" />
 {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
 <style is:global>
 :root{--bg:#0b0e17;--panel:#131829;--panel2:#1a2138;--text:#eef1f8;--muted:#a7b0c6;--accent:#ffb347;--accent2:#7c6cff;--line:#26304d;--ok:#3ddc97}
@@ -58,19 +58,19 @@ audio{width:100%;margin-top:14px}
 </head>
 <body>
 <header class="site"><div class="wrap">
-<a class="logo" href="/">Use<span>Suno</span></a>
+<a class="logo" href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/`}>Use<span>Suno</span></a>
 <nav class="main">
-<a href="/guide/">Guide</a><a href="/tools">Tools</a><a href="/styles">Styles</a>
-<a href="/features">Features</a><a href="/articles/">Articles</a><a href="/extensions/">Extensions</a>
-<a href="/lab/">Lab</a><a href="/about">About</a>
+<a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/guide/`}>Guide</a><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/tools`}>Tools</a><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/styles`}>Styles</a>
+<a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/features`}>Features</a><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/articles/`}>Articles</a><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/extensions/`}>Extensions</a>
+<a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/lab/`}>Lab</a><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/about`}>About</a>
 </nav></div></header>
 <main><div class="wrap"><slot /></div></main>
 <footer class="site"><div class="wrap">
 <div class="cols">
-<div><a class="logo" href="/">Use<span>Suno</span></a><p>Independent prompts, guides and browser tools for people creating music with Suno AI.</p></div>
-<div><b>Learn</b><a href="/guide/">Prompt guide</a><a href="/guide/getting-started/">Getting started</a><a href="/guide/genre/">Genres</a><a href="/guide/glossary/">Glossary</a><a href="/guide/faq/">FAQ</a></div>
-<div><b>Tools</b><a href="/tools">All tools</a><a href="/tools/builder/">Prompt builder</a><a href="/tools/lyrics-timestamp/">Lyrics timestamp</a><a href="/tools/audio-trimmer/">Audio trimmer</a><a href="/tools/tap-bpm/">Tap BPM</a></div>
-<div><b>Site</b><a href="/styles">Style library</a><a href="/articles/">Articles</a><a href="/research/">Research</a><a href="/about">About</a><a href="/contact">Contact</a></div>
+<div><a class="logo" href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/`}>Use<span>Suno</span></a><p>Independent prompts, guides and browser tools for people creating music with Suno AI.</p></div>
+<div><b>Learn</b><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/guide/`}>Prompt guide</a><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/guide/getting-started/`}>Getting started</a><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/guide/genre/`}>Genres</a><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/guide/glossary/`}>Glossary</a><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/guide/faq/`}>FAQ</a></div>
+<div><b>Tools</b><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/tools`}>All tools</a><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/tools/builder/`}>Prompt builder</a><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/tools/lyrics-timestamp/`}>Lyrics timestamp</a><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/tools/audio-trimmer/`}>Audio trimmer</a><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/tools/tap-bpm/`}>Tap BPM</a></div>
+<div><b>Site</b><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/styles`}>Style library</a><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/articles/`}>Articles</a><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/research/`}>Research</a><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/about`}>About</a><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/contact`}>Contact</a></div>
 </div>
 <p class="small" style="margin-top:28px">UseSuno is an independent educational site. It is not affiliated with, endorsed by, or sponsored by Suno, Inc. Suno is a trademark of its respective owner. Always check Suno's current terms before publishing or monetising generated music.</p>
 <p class="small">© {new Date().getFullYear()} UseSuno. Tools run locally in your browser; your files are not uploaded.</p>

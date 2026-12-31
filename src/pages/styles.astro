@@ -16,7 +16,7 @@ const cats=[...new Set(styles.map(s=>s.cat))];
 <p id="none" class="muted" hidden>No styles match that search yet — try a shorter word.</p>
 <h2>How to use these prompts</h2>
 <p>Each entry is a complete brief: genre first, then the sounds that prove it, then the vocal or mood. Paste one into Suno's style field, keep your lyric structure simple for the first test, and generate two versions. If both miss the same way, edit the phrase that describes the miss. If they miss in opposite ways, the prompt is fine and you are hearing normal variance.</p>
-<p>Blend carefully: one genre should lead. Adding a second genre tag is a deliberate fusion, not a safety net. For a guided approach, use the <a href="/tools/builder/">prompt builder</a>; for the theory, read <a href="/guide/prompting/">the prompting guide</a>.</p>
+<p>Blend carefully: one genre should lead. Adding a second genre tag is a deliberate fusion, not a safety net. For a guided approach, use the <a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/tools/builder/`}>prompt builder</a>; for the theory, read <a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/guide/prompting/`}>the prompting guide</a>.</p>
 <script>
 const q=document.getElementById('q'),cat=document.getElementById('cat'),cards=[...document.querySelectorAll('.style-card')],none=document.getElementById('none');
 function filter(){let visible=0;for(const c of cards){const ok=(!cat.value||c.dataset.cat===cat.value)&&c.dataset.text.includes(q.value.trim().toLowerCase());c.style.display=ok?'':'none';if(ok)visible++}none.hidden=visible>0}
