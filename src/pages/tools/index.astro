@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import tools from '../../data/tools.json';
+const cats=[...new Set(tools.map(t=>t.cat))];
+---
+<Base title="Free Suno Tools — Lyrics, Audio & Prompt Utilities | UseSuno" description="36 free browser tools for Suno creators: prompt builder, lyrics timestamp, audio trimmer, converters, BPM finder and more. No uploads." path="/tools">
+<h1>Free tools for Suno creators</h1>
+<div class="quick"><b>Quick answer:</b> All {tools.length} tools run locally in your browser — no sign-up, no uploads, no watermarks. Search below or filter by category.</div>
+<div class="row"><div><label>Search tools<input id="q" type="search" placeholder="e.g. trim, lrc, bpm…" /></label></div>
+<div><label>Category<select id="cat"><option value="">All categories</option>{cats.map(c=><option>{c}</option>)}</select></label></div></div>
+<div class="grid" id="grid">
+{tools.map(t=><div class="card tool-card" data-cat={t.cat} data-text={(t.name+' '+t.blurb).toLowerCase()}>
+<span class="tag">{t.cat}</span><h3><a href={`/tools/${t.slug}/`}>{t.name}</a></h3><p>{t.blurb}</p></div>)}
+</div>
+<p id="none" class="muted" hidden>No tools match that search.</p>
+<script>
+const q=document.getElementById('q'),cat=document.getElementById('cat'),cards=[...document.querySelectorAll('.tool-card')],none=document.getElementById('none');
+function filter(){let v=0;for(const c of cards){const ok=(!cat.value||c.dataset.cat===cat.value)&&c.dataset.text.includes(q.value.trim().toLowerCase());c.style.display=ok?'':'none';if(ok)v++}none.hidden=v>0}
+q.addEventListener('input',filter);cat.addEventListener('change',filter);
+</script>
+</Base>
