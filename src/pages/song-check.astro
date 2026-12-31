@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import SongDeck from '../components/SongDeck.astro';
+const base=import.meta.env.BASE_URL.replace(/\/$/,'');
+const faq=[['Is my song uploaded anywhere?','No. The file is decoded and measured by your browser and is gone when you close the tab.'],['How accurate are the key and tempo?','They are estimates from the audio itself. Songs with a clear beat and steady harmony read well. A free-time intro, a key change or a very sparse mix can fool them, so trust your ears when the two disagree.'],['What loudness should I aim for?','Around -14 LUFS is a common reference for streaming, with about 1 dB of peak headroom. It is a guide, not a rule: a quiet acoustic piece does not need to be pushed.'],['Why does it mention a compressed source?','If there is almost nothing above about 16 kHz, the file has probably been through lossy compression at some point, even if it is saved as WAV now.']];
+---
+<Base title="Song check: tempo, key, loudness and faults in one drop | UseSuno" description="Drop a track and read its tempo, key, loudness, peak, clipping and silence in your browser, with a one-click fix for each problem." path="/song-check/" jsonLd={[{'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(f=>({'@type':'Question',name:f[0],acceptedAnswer:{'@type':'Answer',text:f[1]}}))}]}>
+<h1>Song check</h1>
+<p class="lede">One drop gives you the numbers and the problems: tempo, key, loudness, peak, clipping, dead air and a dull top end. Each fix opens the right tool with your song already loaded.</p>
+<SongDeck />
+<div class="article">
+<h2>What to do with the result</h2>
+<p>Fix things in this order: trim the silence, then set the loudness, then convert. Trimming first means the loudness reading is not diluted by empty seconds, and converting last means you encode to MP3 only once.</p>
+<p>A clipping warning is the one a tool cannot repair well. If the flat spots are audible, go back to a WAV download or regenerate the section, then run the <a href={base+'/tools/distribution-checker/'}>distribution checker</a> before release.</p>
+<h2>Questions</h2>{faq.map(f=><details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}
+</div>
+</Base>

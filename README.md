@@ -12,6 +12,13 @@ npm run build
 
 The default build targets the existing GitHub Pages project path `/Usesuno`; the static output is `dist/`. This does not deploy the website on its own. Do not point metadata at a domain you do not own.
 
+## Studio features
+
+- Song check (`/song-check/`): tempo, key, loudness, peak, clipping, silence and top-end read from one file, with a fix button per issue.
+- Practice files and drop areas on every file tool; an exported file can be sent straight to the next tool (kept in IndexedDB for at most ten minutes).
+- Ctrl+K finder, and a service worker so visited pages open offline.
+- Page text lives in `src/data/pages.json` and `src/data/tools.json`. Facts about Suno are dated December 31, 2026 and need rechecking when Suno changes.
+
 ## Scope
 
 - All 175 reference sitemap routes mapped, plus privacy and terms: 177 pages.

@@ -1,9 +1,8 @@
 ---
-const {tool,group,featured=false}=Astro.props;
+import ToolIcon from './ToolIcon.astro';
+const {tool,group}=Astro.props;
 const base=import.meta.env.BASE_URL.replace(/\/$/,'');
-const icons={trim:'✂',slowed:'≋',spectrogram:'▥',lufs:'▥',distribution:'⌕',canvasvideo:'▷','normalize-audio':'▤',id3:'♬',bitrate:'⇅',convert:'⇄',convertwav:'⇄',join:'⧉',ringtone:'♫',cover:'▣',bpmkey:'♪',tapbpm:'◉',builder:'✦',random:'⤨',normalize:'☷',exclude:'⊘',mv:'▷',timestamp:'◷',diff:'≠',formatter:'☷',cleaner:'✧',tagremover:'⌫',description:'✎',rhyme:'≋',timing:'◷',lrcsrt:'⇄',srtlrc:'⇄',lrctxt:'≡',inspect:'⌕','creator':'◉'};
 ---
-<a class:list={['tool-card',featured&&'featured']} href={base+'/tools/'+tool.slug+'/'} data-tool data-group={group} data-search={(tool.name+' '+tool.blurb+' '+tool.slug).toLowerCase()}>
-<div class="card-copy"><span class="tool-icon" aria-hidden="true">{icons[tool.type]||'✦'}</span><h3>{tool.name}</h3><p>{tool.blurb}</p><strong>Open tool →</strong></div>
-{featured&&<div class="wave-preview" aria-hidden="true">{Array.from({length:44},(_,i)=><i style={'--h:'+(16+(Math.sin(i*1.7)**2)*44)+'px'} />)}</div>}
+<a class="tool-card" href={base+'/tools/'+tool.slug+'/'} data-family={group} data-tool data-group={group} data-search={(tool.name+' '+tool.blurb+' '+tool.slug).toLowerCase()}>
+<span class="tool-icon"><ToolIcon slug={tool.slug} /></span><h3>{tool.name}</h3><p>{tool.blurb}</p>
 </a>

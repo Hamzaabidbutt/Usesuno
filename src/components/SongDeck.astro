@@ -1,0 +1,19 @@
+---
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<div class="deck" id="song-deck" data-base={base}>
+  <canvas width="1200" height="220" hidden aria-label="Waveform of your track"></canvas>
+  <div class="deck-idle" aria-hidden="true">{Array.from({length: 56}, (_, i) => <i style={'--h:' + (14 + Math.abs(Math.sin(i * 0.53) * Math.sin(i * 0.17 + 1)) * 86) + '%'} />)}</div>
+  <p class="deck-status" data-status role="status">Drop a song here to read its tempo, key, loudness and problems.</p>
+  <div class="dz-actions">
+    <button type="button" class="btn" data-pick>Choose a song</button>
+    <button type="button" class="btn ghost" data-demo>Try a practice clip</button>
+  </div>
+  <input type="file" class="dz-input" accept="audio/*,.mp3,.wav,.m4a,.flac,.ogg" aria-label="Song to check" />
+  <div data-out></div>
+</div>
+<script>
+  import { mount } from '../scripts/song-check.js';
+  const deck = document.querySelector('#song-deck');
+  if (deck) mount(deck);
+</script>

@@ -5,32 +5,46 @@ export function getStaticPaths(){
   return pages.map(p=>({params:{slug:p.path.replace(/^\//,'').replace(/\/$/,'')||undefined},props:{page:p}}));
 }
 const { page } = Astro.props;
-const related = pages.filter(p=>p.path!==page.path && p.path.startsWith(page.path.endsWith('/')?page.path:page.path+'/')).slice(0,30);
-const isHub=related.length>0;
-const jsonLd = page.faq?.length ? {"@context":"https://schema.org","@type":"FAQPage","mainEntity":page.faq.map(f=>({"@type":"Question","name":f[0],"acceptedAnswer":{"@type":"Answer","text":f[1]}}))} : undefined;
+const base=import.meta.env.BASE_URL.replace(/\/$/,'');
+const parts=page.path.split('/').filter(Boolean);
+const clean=p=>p.replace(/\/$/,'');
+const crumbs=parts.slice(0,-1).map((_,i)=>pages.find(p=>clean(p.path)==='/'+parts.slice(0,i+1).join('/'))).filter(Boolean);
+const children=pages.filter(p=>p.path!==page.path&&p.path.startsWith(clean(page.path)+'/')).slice(0,60);
+const parent=clean(page.path).split('/').slice(0,-1).join('/');
+const siblings=parent?pages.filter(p=>p.path!==page.path&&clean(p.path).split('/').slice(0,-1).join('/')===parent):[];
+const start=siblings.length?pages.indexOf(page)%siblings.length:0;
+const near=siblings.length?[...siblings.slice(start),...siblings.slice(0,start)].slice(0,6):[];
+const site=p=>new URL(base+p,Astro.site).href;
+const jsonLd=[{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{name:'Home',path:'/'},...crumbs.map(c=>({name:c.h1,path:c.path})),{name:page.h1,path:page.path}].map((c,i)=>({'@type':'ListItem',position:i+1,name:c.name,item:site(c.path)}))}];
+if(parts[0]==='articles'&&parts.length>1)jsonLd.push({'@context':'https://schema.org','@type':'Article',headline:page.h1,description:page.desc,mainEntityOfPage:site(page.path),publisher:{'@type':'Organization',name:'UseSuno'}});
+if(page.faq?.length)jsonLd.push({'@context':'https://schema.org','@type':'FAQPage',mainEntity:page.faq.map(f=>({'@type':'Question',name:f[0],acceptedAnswer:{'@type':'Answer',text:f[1]}}))});
+const link=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;').replace(/\[([^\]]+)\]\((\/[^)\s]*|https:\/\/[^)\s]+)\)/g,(_,t,h)=>'<a href="'+(h.startsWith('/')?base+h:h)+'">'+t+'</a>');
 ---
 <Base title={page.title} description={page.desc} path={page.path} jsonLd={jsonLd}>
-<p class="breadcrumb"><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}/`}>Home</a> / {page.path.split('/').filter(Boolean).join(' / ')}</p>
-<header class="page-head"><span class="eyebrow">{page.path.split('/').filter(Boolean)[0] || "Guide"}</span><h1>{page.h1}</h1><p class="lede">{page.quick}</p></header>
+<p class="breadcrumb"><a href={base+'/'}>Home</a>{crumbs.map(c=><> / <a href={base+c.path}>{c.h1}</a></>)}</p>
+<article class="article">
+<header><h1>{page.h1}</h1><p class="quick">{page.quick}</p></header>
 {page.path==='/contact' && (
-  <form class="card" id="feedback-form" style="max-width:640px">
+  <form class="card" id="feedback-form">
     <label>Subject<input name="subject" required /></label>
     <label>Message<textarea name="message" rows="6" required></textarea></label>
-    <p><button class="btn" type="submit">Save feedback draft</button></p>
-    <p id="feedback-status" class="muted small" role="status">This saves a local text file; a support inbox has not been configured.</p>
+    <p><button class="btn" type="submit">Save my message as a file</button></p>
+    <p id="feedback-status" class="muted small" role="status">No inbox is connected yet, so nothing is sent from this form.</p>
   </form>
 )}
-{page.list && <div class="grid">{page.list.map(item=>(
-  <div class="card"><h3>{item}</h3><p class="small">{item}, intimate lead vocal, clear chorus lift, polished mix</p>
-  <button class="btn ghost copybtn" data-copy={`${item}, intimate lead vocal, clear chorus lift, polished mix`}>Copy prompt</button></div>
-))}</div>}
 {page.sections.map(s=>(
-  <section><h2>{s.h}</h2>{s.paras.map(par=><p>{par}</p>)}</section>
+  <section><h2>{s.h}</h2>
+  {s.blocks.map(b=>b.p?<p set:html={link(b.p)}/>
+    :b.ul?<ul>{b.ul.map(i=><li set:html={link(i)}/>)}</ul>
+    :b.ol?<ol>{b.ol.map(i=><li set:html={link(i)}/>)}</ol>
+    :b.prompt?<div class="prompt-box"><code>{b.prompt}</code><button type="button" class="chip copybtn" data-copy={b.prompt}>Copy</button></div>
+    :b.table?<div class="table-scroll"><table><thead><tr>{b.table[0].map(c=><th>{c}</th>)}</tr></thead><tbody>{b.table.slice(1).map(r=><tr>{r.map(c=><td set:html={link(c)}/>)}</tr>)}</tbody></table></div>
+    :null)}
+  </section>
 ))}
-{page.faq?.length>0 && <section><h2>Frequently asked questions</h2>
-{page.faq.map(f=><details><summary>{f[0]}</summary><p>{f[1]}</p></details>)}</section>}
-{related.length>0 && <section><h2>Keep exploring</h2><div class="grid">
-{related.map(r=><div class="card"><h3><a href={`${import.meta.env.BASE_URL.replace(/\/$/,'')}${r.path}`}>{r.h1}</a></h3><p>{r.desc}</p></div>)}
-</div></section>}
-<script>document.querySelectorAll('.copybtn').forEach(b=>b.addEventListener('click',async()=>{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied';setTimeout(()=>b.textContent='Copy prompt',1500)}));const f=document.querySelector('#feedback-form');if(f)f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([String(d.get('subject'))+'\n\n'+String(d.get('message'))],{type:'text/plain'}));a.download='usesuno-feedback.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);document.querySelector('#feedback-status').textContent='Draft saved. Nothing was sent.'});</script>
+{page.faq?.length>0 && <section><h2>Questions</h2>{page.faq.map(f=><details><summary>{f[0]}</summary><p set:html={link(f[1])}/></details>)}</section>}
+</article>
+{children.length>0 && <section><h2>In this section</h2><div class="grid">{children.map(r=><div class="card"><h3><a href={base+r.path}>{r.h1}</a></h3><p>{r.desc}</p></div>)}</div></section>}
+{near.length>0 && <section><h2>Read next</h2><ul class="reading">{near.map(r=><li><a href={base+r.path}>{r.h1}</a><p>{r.desc}</p></li>)}</ul></section>}
+<script>document.querySelectorAll('.copybtn').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch{b.textContent='Select and copy'}setTimeout(()=>b.textContent='Copy',1600)}));const f=document.querySelector('#feedback-form');if(f)f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([String(d.get('subject'))+'\n\n'+String(d.get('message'))],{type:'text/plain'}));a.download='usesuno-message.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);document.querySelector('#feedback-status').textContent='Saved as a file on your device. Nothing was sent.'});</script>
 </Base>

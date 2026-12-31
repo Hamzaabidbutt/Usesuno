@@ -1,1 +1,1182 @@
-[{"slug":"lyrics-mv","name":"Lyrics MV Studio","type":"mv","cat":"Video","blurb":"Turn your local audio and timed lyric lines into a lyric video with visual styles.","title":"Lyrics MV Studio — Free Browser Tool | UseSuno","desc":"Turn your local audio and timed lyric lines into a lyric video with visual styles. Independent browser utility.","quick":"Turn your local audio and timed lyric lines into a lyric video with visual styles.","sections":[{"h":"How to use Lyrics MV Studio","paras":["Choose your own audio, paste or load timed lyrics, customize the animated text, dimensions and background, and preview. Save the editable project or export video in a supported format."]},{"h":"Tips and limitations","paras":["Video rendering and audio playback depend on your browser and device. Choose a smaller resolution or shorter project if memory is limited."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Video rendering and audio playback depend on your browser and device. Choose a smaller resolution or shorter project if memory is limited."]]},{"slug":"builder","name":"Suno Prompt Builder","type":"builder","cat":"Prompt","blurb":"Build a Style prompt from genre, instruments, mood, vocals, production, groove, song arc and harmony.","title":"Suno Prompt Builder — Free Browser Tool | UseSuno","desc":"Build a Style prompt from genre, instruments, mood, vocals, production, groove, song arc and harmony. Independent browser utility.","quick":"Build a Style prompt from genre, instruments, mood, vocals, production, groove, song arc and harmony.","sections":[{"h":"How to use Suno Prompt Builder","paras":["Select or type a direction for the eight dimensions. The preview updates as you edit. Switch between labelled and natural-language output, edit the text, and copy when ready."]},{"h":"Tips and limitations","paras":["Start with one genre and one or two instruments. Add vocal, mood and production details only when helpful. Leave optional groove, arrangement and harmony fields empty if they do not matter."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Start with one genre and one or two instruments. Add vocal, mood and production details only when helpful. Leave optional groove, arrangement and harmony fields empty if they do not matter."]]},{"slug":"diff","name":"Lyrics Text Diff","type":"diff","cat":"Lyrics","blurb":"Compare two lyric drafts line by line to see wording, length and structural differences.","title":"Lyrics Text Diff — Free Browser Tool | UseSuno","desc":"Compare two lyric drafts line by line to see wording, length and structural differences. Independent browser utility.","quick":"Compare two lyric drafts line by line to see wording, length and structural differences.","sections":[{"h":"How to use Lyrics Text Diff","paras":["Paste an original and a revised draft. Run the comparison to see inserted, removed or changed lines and per-line differences."]},{"h":"Tips and limitations","paras":["A different line is not necessarily a worse line. Compare the changes against the melody space and original creative intention."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","A different line is not necessarily a worse line. Compare the changes against the melody space and original creative intention."]]},{"slug":"profile-downloader","name":"Creator Insights","type":"creator","cat":"Inspect","blurb":"Summarize a creator catalog from imported public metadata: track lengths, tags and style trends.","title":"Creator Insights — Free Browser Tool | UseSuno","desc":"Summarize a creator catalog from imported public metadata: track lengths, tags and style trends. Independent browser utility.","quick":"Summarize a creator catalog from imported public metadata: track lengths, tags and style trends.","sections":[{"h":"How to inspect metadata","paras":["Use a local audio file or metadata you are allowed to process. Paste a supported JSON or CSV export to inspect details without sending your data to a server. A public song or creator URL alone cannot guarantee that a metadata service is available."]},{"h":"What to review","paras":["Check duration, title and tags where available. Catalog summaries describe only imported records, so they may not represent every track a creator has published."]}],"faq":[["Does this fetch audio from a song link?","No. It does not download external songs. Choose your own audio or import metadata."],["Can I inspect any creator catalog?","Import a catalog export you have permission to use. Live lookup requires an authorized metadata provider."]]},{"slug":"parser","name":"Song Inspector","type":"song-inspector","cat":"Inspect","blurb":"Read song details from metadata you provide or analyze an audio file from your device.","title":"Song Inspector — Free Browser Tool | UseSuno","desc":"Read song details from metadata you provide or analyze an audio file from your device. Independent browser utility.","quick":"Read song details from metadata you provide or analyze an audio file from your device.","sections":[{"h":"How to inspect metadata","paras":["Use a local audio file or metadata you are allowed to process. Paste a supported JSON or CSV export to inspect details without sending your data to a server. A public song or creator URL alone cannot guarantee that a metadata service is available."]},{"h":"What to review","paras":["Check duration, title and tags where available. Catalog summaries describe only imported records, so they may not represent every track a creator has published."]}],"faq":[["Does this fetch audio from a song link?","No. It does not download external songs. Choose your own audio or import metadata."],["Can I inspect any creator catalog?","Import a catalog export you have permission to use. Live lookup requires an authorized metadata provider."]]},{"slug":"formatter","name":"Structure Tag Helper","type":"formatter","cat":"Lyrics","blurb":"Insert standard section labels, clean spacing and flag unrecognized structure tags.","title":"Structure Tag Helper — Free Browser Tool | UseSuno","desc":"Insert standard section labels, clean spacing and flag unrecognized structure tags. Independent browser utility.","quick":"Insert standard section labels, clean spacing and flag unrecognized structure tags.","sections":[{"h":"How to use Structure Tag Helper","paras":["Paste lyrics, insert section labels with the controls, and review warnings about unrecognized labels. Copy the formatted text."]},{"h":"Tips and limitations","paras":["Section labels can describe musical roles but cannot guarantee that a model follows them. Keep line breaks and refrain repetitions intentional."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Section labels can describe musical roles but cannot guarantee that a model follows them. Keep line breaks and refrain repetitions intentional."]]},{"slug":"timing","name":"Duration Estimator","type":"timing","cat":"Lyrics","blurb":"Estimate singing time from syllables and pace, with per-section measurements.","title":"Duration Estimator — Free Browser Tool | UseSuno","desc":"Estimate singing time from syllables and pace, with per-section measurements. Independent browser utility.","quick":"Estimate singing time from syllables and pace, with per-section measurements.","sections":[{"h":"How to use Duration Estimator","paras":["Paste lyrics, set the estimated vocal pace, and review line and section totals. Adjust for pauses and repetitions."]},{"h":"Tips and limitations","paras":["The tool estimates duration from textual patterns; phrasing, held notes, tempo shifts and instrumental sections will alter real singing time."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","The tool estimates duration from textual patterns; phrasing, held notes, tempo shifts and instrumental sections will alter real singing time."]]},{"slug":"normalize","name":"Lyrics Tag Normalizer","type":"cleaner","cat":"Lyrics","blurb":"Map multilingual section labels into familiar English tags while keeping lyric lines intact.","title":"Lyrics Tag Normalizer — Free Browser Tool | UseSuno","desc":"Map multilingual section labels into familiar English tags while keeping lyric lines intact. Independent browser utility.","quick":"Map multilingual section labels into familiar English tags while keeping lyric lines intact.","sections":[{"h":"How to use Lyrics Tag Normalizer","paras":["Paste multilingual section labels and lyrics. Normalize the supported aliases, review changes and copy the result."]},{"h":"Tips and limitations","paras":["The tool changes recognized labels, not the meaning or language of the lyric lines. Unrecognized labels may need manual review."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","The tool changes recognized labels, not the meaning or language of the lyric lines. Unrecognized labels may need manual review."]]},{"slug":"exclude","name":"Exclude Styles Generator","type":"exclude","cat":"Prompt","blurb":"Choose genres, instruments, production traits and voices to avoid; copy an exclusion list.","title":"Exclude Styles Generator — Free Browser Tool | UseSuno","desc":"Choose genres, instruments, production traits and voices to avoid; copy an exclusion list. Independent browser utility.","quick":"Choose genres, instruments, production traits and voices to avoid; copy an exclusion list.","sections":[{"h":"How to use Exclude Styles Generator","paras":["Choose unwanted traits from groups or add your own. Copy the deduplicated list into an exclusion field where supported."]},{"h":"Tips and limitations","paras":["Do not exclude every sound. Focus on unwanted genres, vocal delivery, timbres or production artifacts."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Do not exclude every sound. Focus on unwanted genres, vocal delivery, timbres or production artifacts."]]},{"slug":"random","name":"Random Style Generator","type":"random","cat":"Prompt","blurb":"Roll a new five-pillar Style idea, lock selected choices and reroll the others.","title":"Random Style Generator — Free Browser Tool | UseSuno","desc":"Roll a new five-pillar Style idea, lock selected choices and reroll the others. Independent browser utility.","quick":"Roll a new five-pillar Style idea, lock selected choices and reroll the others.","sections":[{"h":"How to use Random Style Generator","paras":["Roll five Style dimensions, lock any you want to keep, and reroll the others. Copy the resulting text."]},{"h":"Tips and limitations","paras":["A generated brief is a starting point, not a guarantee of a particular sound. Change one dimension at a time."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","A generated brief is a starting point, not a guarantee of a particular sound. Change one dimension at a time."]]},{"slug":"cleaner","name":"Style String Cleaner","type":"normalize","cat":"Prompt","blurb":"Remove duplicate tags, trim excess wording and check a Style prompt against your character budget.","title":"Style String Cleaner — Free Browser Tool | UseSuno","desc":"Remove duplicate tags, trim excess wording and check a Style prompt against your character budget. Independent browser utility.","quick":"Remove duplicate tags, trim excess wording and check a Style prompt against your character budget.","sections":[{"h":"How to use Style String Cleaner","paras":["Paste a Style string. Review the deduplicated output, adjust the character budget and cleanup options, then copy it."]},{"h":"Tips and limitations","paras":["Repeated words and vague praise consume space without specifying a useful musical change. Keep concrete sonic terms you can compare."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Repeated words and vague praise consume space without specifying a useful musical change. Keep concrete sonic terms you can compare."]]},{"slug":"lyrics-timestamp","name":"Lyrics Timestamp","type":"timestamp","cat":"Lyrics","blurb":"Sync lyric lines to your own audio and export timed text in LRC, SRT or VTT.","title":"Lyrics Timestamp — Free Browser Tool | UseSuno","desc":"Sync lyric lines to your own audio and export timed text in LRC, SRT or VTT. Independent browser utility.","quick":"Sync lyric lines to your own audio and export timed text in LRC, SRT or VTT.","sections":[{"h":"How to use Lyrics Timestamp","paras":["Choose a local audio file, load or paste your own lyrics, play the audio and mark line or word starts. Edit timings and export LRC, SRT or VTT; use embedded MP3 lyric support where appropriate."]},{"h":"Tips and limitations","paras":["Listen through the complete song before saving. The time a lyric begins matters more than a rough estimate; adjust offsets rather than deleting intentional pauses."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Listen through the complete song before saving. The time a lyric begins matters more than a rough estimate; adjust offsets rather than deleting intentional pauses."]]},{"slug":"mp3-tag-editor","name":"MP3 Tag Editor","type":"id3","cat":"Audio","blurb":"View and edit the title, artist and album tags inside an MP3 file.","title":"MP3 Tag Editor — Free Online Tool | UseSuno","desc":"View and edit the title, artist and album tags inside an MP3 file. Free, no sign-up, and your files never leave your browser.","quick":"View and edit the title, artist and album tags inside an MP3 file. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use MP3 Tag Editor","paras":["Select your local supported MP3, WAV, FLAC or M4A file. Edit common tags and cover art, then save an updated copy."]},{"h":"Tips and limitations","paras":["Tag fields vary by format. Preserve your original; specialized metadata such as custom chapters may need a dedicated editor."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Tag fields vary by format. Preserve your original; specialized metadata such as custom chapters may need a dedicated editor."]]},{"slug":"tap-bpm","name":"Tap BPM Counter","type":"tapbpm","cat":"Audio","blurb":"Tap along to any song to measure its tempo in beats per minute.","title":"Tap BPM Counter — Free Online Tool | UseSuno","desc":"Tap along to any song to measure its tempo in beats per minute. Free, no sign-up, and your files never leave your browser.","quick":"Tap along to any song to measure its tempo in beats per minute. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use Tap BPM Counter","paras":["Tap on the beat or press Space repeatedly. Read the rolling tempo and adjust half/double time if values feel off."]},{"h":"Tips and limitations","paras":["Tap at a consistent beat subdivision; a smaller or larger reading may reflect the same musical pulse."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Tap at a consistent beat subdivision; a smaller or larger reading may reflect the same musical pulse."]]},{"slug":"bpm-key-finder","name":"BPM & Key Finder","type":"bpmkey","cat":"Audio","blurb":"Estimate tempo and musical key from an audio file, analysed locally.","title":"BPM & Key Finder — Free Online Tool | UseSuno","desc":"Estimate tempo and musical key from an audio file, analysed locally. Free, no sign-up, and your files never leave your browser.","quick":"Estimate tempo and musical key from an audio file, analysed locally. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use BPM & Key Finder","paras":["Select a local audio file and run the analyzer. Review estimated tempo, alternate candidates, pitch class/key and Camelot information."]},{"h":"Tips and limitations","paras":["Sparse percussion, changing tempo, chromatic harmony and key changes can confuse automated detection. Confirm important values by ear or in a DAW."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Sparse percussion, changing tempo, chromatic harmony and key changes can confuse automated detection. Confirm important values by ear or in a DAW."]]},{"slug":"audio-converter","name":"Audio Converter","type":"convert","cat":"Audio","blurb":"Convert audio between MP3 and WAV in your browser.","title":"Audio Converter — Free Online Tool | UseSuno","desc":"Convert audio between MP3 and WAV in your browser. Free, no sign-up, and your files never leave your browser.","quick":"Convert audio between MP3 and WAV in your browser. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use Audio Converter","paras":["Choose supported audio files, select the output MP3 or WAV, sample rate, channels and encoding settings, then convert and download individual files or a ZIP."]},{"h":"Tips and limitations","paras":["Conversion does not restore detail lost in the source. Browser decoding support varies, and very large files may exceed device memory."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Conversion does not restore detail lost in the source. Browser decoding support varies, and very large files may exceed device memory."]]},{"slug":"m4a-to-mp3","name":"M4A to MP3 Converter","type":"convert","cat":"Audio","blurb":"Convert an M4A recording or song export to MP3.","title":"M4A to MP3 Converter — Free Online Tool | UseSuno","desc":"Convert an M4A recording or song export to MP3. Free, no sign-up, and your files never leave your browser.","quick":"Convert an M4A recording or song export to MP3. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use M4A to MP3 Converter","paras":["Select M4A input, choose MP3 bitrate and sample rate, then convert. Save individual results or download a ZIP."]},{"h":"Tips and limitations","paras":["AAC or ALAC decoding depends on your browser. Supported metadata may be retained, but check the exported tags in your player."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","AAC or ALAC decoding depends on your browser. Supported metadata may be retained, but check the exported tags in your player."]]},{"slug":"wav-to-mp3","name":"WAV to MP3 Converter","type":"convert","cat":"Audio","blurb":"Compress a WAV file to MP3 at the bitrate you choose.","title":"WAV to MP3 Converter — Free Online Tool | UseSuno","desc":"Compress a WAV file to MP3 at the bitrate you choose. Free, no sign-up, and your files never leave your browser.","quick":"Compress a WAV file to MP3 at the bitrate you choose. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use WAV to MP3 Converter","paras":["Select one or more WAV files, choose MP3 quality and sample rate, then convert. Save individual tracks or a ZIP."]},{"h":"Tips and limitations","paras":["Keep uncompressed masters. MP3 reduces size using lossy compression; a higher bitrate generally retains more of the source."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Keep uncompressed masters. MP3 reduces size using lossy compression; a higher bitrate generally retains more of the source."]]},{"slug":"mp3-to-wav","name":"MP3 to WAV Converter","type":"convertwav","cat":"Audio","blurb":"Decode an MP3 into an uncompressed WAV file for editing.","title":"MP3 to WAV Converter — Free Online Tool | UseSuno","desc":"Decode an MP3 into an uncompressed WAV file for editing. Free, no sign-up, and your files never leave your browser.","quick":"Decode an MP3 into an uncompressed WAV file for editing. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use MP3 to WAV Converter","paras":["Select local MP3 files and choose WAV PCM 16-bit, PCM 24-bit or float32, then convert and download."]},{"h":"Tips and limitations","paras":["WAV is larger and useful in editing workflows, but decoding a lossy MP3 cannot recover discarded frequencies."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","WAV is larger and useful in editing workflows, but decoding a lossy MP3 cannot recover discarded frequencies."]]},{"slug":"audio-trimmer","name":"Audio Trimmer","type":"trim","cat":"Audio","blurb":"Cut the start and end of an audio file and export the section you keep.","title":"Audio Trimmer — Free Online Tool | UseSuno","desc":"Cut the start and end of an audio file and export the section you keep. Free, no sign-up, and your files never leave your browser.","quick":"Cut the start and end of an audio file and export the section you keep. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use Audio Trimmer","paras":["Open a local audio file, inspect the waveform, set start/end boundaries and fades, then preview and export a clip."]},{"h":"Tips and limitations","paras":["Check cut points using headphones. Short fades can reduce clicks at abrupt boundaries."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Check cut points using headphones. Short fades can reduce clicks at abrupt boundaries."]]},{"slug":"audio-normalizer","name":"Audio Normalizer","type":"normalize-audio","cat":"Audio","blurb":"Bring a quiet or loud file to a consistent peak level.","title":"Audio Normalizer — Free Online Tool | UseSuno","desc":"Bring a quiet or loud file to a consistent peak level. Free, no sign-up, and your files never leave your browser.","quick":"Bring a quiet or loud file to a consistent peak level. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use Audio Normalizer","paras":["Load local audio, select peak, estimated loudness or manual-gain target, examine the proposed gain/clipping, and export a processed copy."]},{"h":"Tips and limitations","paras":["Loudness targets are not a promise of a platform’s playback behavior. This browser meter is an estimate, not certified mastering instrumentation."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Loudness targets are not a promise of a platform’s playback behavior. This browser meter is an estimate, not certified mastering instrumentation."]]},{"slug":"mp3-bitrate-converter","name":"MP3 Bitrate Converter","type":"bitrate","cat":"Audio","blurb":"Re-encode an MP3 at a lower or higher bitrate.","title":"MP3 Bitrate Converter — Free Online Tool | UseSuno","desc":"Re-encode an MP3 at a lower or higher bitrate. Free, no sign-up, and your files never leave your browser.","quick":"Re-encode an MP3 at a lower or higher bitrate. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use MP3 Bitrate Converter","paras":["Load local MP3 files and choose a new bitrate. Convert and save tracks individually or in a ZIP."]},{"h":"Tips and limitations","paras":["Repeated lossy encoding can increase artifacts. Keep the original file and choose a bitrate suited to your destination."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Repeated lossy encoding can increase artifacts. Keep the original file and choose a bitrate suited to your destination."]]},{"slug":"lrc-to-srt","name":"LRC to SRT Converter","type":"lrcsrt","cat":"Lyrics","blurb":"Convert synced LRC lyrics into SRT subtitles.","title":"LRC to SRT Converter — Free Online Tool | UseSuno","desc":"Convert synced LRC lyrics into SRT subtitles. Free, no sign-up, and your files never leave your browser.","quick":"Convert synced LRC lyrics into SRT subtitles. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use LRC to SRT Converter","paras":["Paste or import timed LRC lyrics, set offset and final line timing where needed, then export an SRT file."]},{"h":"Tips and limitations","paras":["LRC usually provides starts only; subtitle end times need to be inferred or supplied. Review the result against your audio."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","LRC usually provides starts only; subtitle end times need to be inferred or supplied. Review the result against your audio."]]},{"slug":"srt-to-lrc","name":"SRT to LRC Converter","type":"srtlrc","cat":"Lyrics","blurb":"Convert SRT subtitles into synced LRC lyrics.","title":"SRT to LRC Converter — Free Online Tool | UseSuno","desc":"Convert SRT subtitles into synced LRC lyrics. Free, no sign-up, and your files never leave your browser.","quick":"Convert SRT subtitles into synced LRC lyrics. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use SRT to LRC Converter","paras":["Paste or import numbered SRT blocks and choose timing options. Export the synchronized LRC text."]},{"h":"Tips and limitations","paras":["SRT has explicit ends while LRC primarily expresses start times. Check blank markers and overlapping lines after conversion."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","SRT has explicit ends while LRC primarily expresses start times. Check blank markers and overlapping lines after conversion."]]},{"slug":"lrc-to-txt","name":"LRC to TXT Converter","type":"lrctxt","cat":"Lyrics","blurb":"Strip timestamps from LRC lyrics to get plain text.","title":"LRC to TXT Converter — Free Online Tool | UseSuno","desc":"Strip timestamps from LRC lyrics to get plain text. Free, no sign-up, and your files never leave your browser.","quick":"Strip timestamps from LRC lyrics to get plain text. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use LRC to TXT Converter","paras":["Paste or import an LRC file and remove timing and metadata markers. Copy or download the plain text."]},{"h":"Tips and limitations","paras":["Repeated timestamps may map to one lyric line; review ordering and intentional repeated text."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Repeated timestamps may map to one lyric line; review ordering and intentional repeated text."]]},{"slug":"audio-joiner","name":"Audio Joiner","type":"join","cat":"Audio","blurb":"Join two or more audio files into one continuous track.","title":"Audio Joiner — Free Online Tool | UseSuno","desc":"Join two or more audio files into one continuous track. Free, no sign-up, and your files never leave your browser.","quick":"Join two or more audio files into one continuous track. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use Audio Joiner","paras":["Load multiple audio parts, arrange them in order, configure gap or crossfade options and matching, then preview and export."]},{"h":"Tips and limitations","paras":["Crossfades overlap time. Check adjacent parts for timing, levels and any unintended clipping."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Crossfades overlap time. Check adjacent parts for timing, levels and any unintended clipping."]]},{"slug":"ringtone-maker","name":"Ringtone Maker","type":"ringtone","cat":"Audio","blurb":"Cut a short, faded section of a song as a phone ringtone.","title":"Ringtone Maker — Free Online Tool | UseSuno","desc":"Cut a short, faded section of a song as a phone ringtone. Free, no sign-up, and your files never leave your browser.","quick":"Cut a short, faded section of a song as a phone ringtone. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use Ringtone Maker","paras":["Choose audio you own, set a start and a short duration, apply fades and preview. Export MP3/WAV or genuine M4R where AAC/MP4 recording is supported."]},{"h":"Tips and limitations","paras":["iPhone compatibility requires actual AAC-in-MP4 rather than a renamed audio file. Your browser may not support that encoder."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","iPhone compatibility requires actual AAC-in-MP4 rather than a renamed audio file. Your browser may not support that encoder."]]},{"slug":"cover-art-resizer","name":"Cover Art Resizer","type":"cover","cat":"Image","blurb":"Resize cover artwork to exact square sizes for distributors and players.","title":"Cover Art Resizer — Free Online Tool | UseSuno","desc":"Resize cover artwork to exact square sizes for distributors and players. Free, no sign-up, and your files never leave your browser.","quick":"Resize cover artwork to exact square sizes for distributors and players. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use Cover Art Resizer","paras":["Load a local image, select crop or padding and the desired square dimensions, then export JPG or PNG. Adjust quality or target size."]},{"h":"Tips and limitations","paras":["Upscaling cannot invent missing detail. Confirm the actual image size, format and rights before distributing."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Upscaling cannot invent missing detail. Confirm the actual image size, format and rights before distributing."]]},{"slug":"song-description-generator","name":"Song Description Generator","type":"description","cat":"Lyrics","blurb":"Draft social posts and video descriptions using your own title, credits and song details.","title":"Song Description Generator — Free Browser Tool | UseSuno","desc":"Draft social posts and video descriptions using your own title, credits and song details. Independent browser utility.","quick":"Draft social posts and video descriptions using your own title, credits and song details.","sections":[{"h":"How to use Song Description Generator","paras":["Enter the song title, description details and credits, then choose output for a video or social platform. Review character counts and copy."]},{"h":"Tips and limitations","paras":["Add factual credits and your own release information. Avoid claiming an artist endorsement, rights clearance or publication date you cannot verify."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Add factual credits and your own release information. Avoid claiming an artist endorsement, rights clearance or publication date you cannot verify."]]},{"slug":"slowed-reverb","name":"Slowed + Reverb Maker","type":"slowed","cat":"Audio","blurb":"Slow a track down and add spacious reverb, then export it.","title":"Slowed + Reverb Maker — Free Online Tool | UseSuno","desc":"Slow a track down and add spacious reverb, then export it. Free, no sign-up, and your files never leave your browser.","quick":"Slow a track down and add spacious reverb, then export it. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use Slowed + Reverb Maker","paras":["Load your audio, select playback speed, reverb and bass controls, preview, and save a processed copy."]},{"h":"Tips and limitations","paras":["Changing playback speed also changes pitch with traditional resampling. Reduce gain if added effects create clipping."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Changing playback speed also changes pitch with traditional resampling. Reduce gain if added effects create clipping."]]},{"slug":"spectrogram-viewer","name":"Spectrogram Viewer","type":"spectrogram","cat":"Audio","blurb":"See the frequency content of an audio file over time.","title":"Spectrogram Viewer — Free Online Tool | UseSuno","desc":"See the frequency content of an audio file over time. Free, no sign-up, and your files never leave your browser.","quick":"See the frequency content of an audio file over time. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use Spectrogram Viewer","paras":["Load local audio and inspect the time-frequency display. Adjust view options to see how energy changes through the track."]},{"h":"Tips and limitations","paras":["A frequency cutoff can suggest a lossy source, but filters and mastering choices can create similar patterns. It is not proof of provenance."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","A frequency cutoff can suggest a lossy source, but filters and mastering choices can create similar patterns. It is not proof of provenance."]]},{"slug":"lufs-meter","name":"LUFS Meter","type":"lufs","cat":"Audio","blurb":"Analyze an audio file for loudness and peak estimates, then compare with streaming targets.","title":"LUFS Meter — Free Browser Tool | UseSuno","desc":"Analyze an audio file for loudness and peak estimates, then compare with streaming targets. Independent browser utility.","quick":"Analyze an audio file for loudness and peak estimates, then compare with streaming targets.","sections":[{"h":"How to use LUFS Meter","paras":["Load a local audio file and review estimated integrated loudness, loudness range and interpolated true peak. Compare with indicative targets."]},{"h":"Tips and limitations","paras":["The meter uses a browser approximation. Delivery standards and platforms can differ; verify final masters using calibrated tools."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","The meter uses a browser approximation. Delivery standards and platforms can differ; verify final masters using calibrated tools."]]},{"slug":"distribution-checker","name":"Distribution Checker","type":"distribution","cat":"Release","blurb":"Inspect your audio and optional cover art before distributing a track.","title":"Distribution Checker — Free Browser Tool | UseSuno","desc":"Inspect your audio and optional cover art before distributing a track. Independent browser utility.","quick":"Inspect your audio and optional cover art before distributing a track.","sections":[{"h":"How to use Distribution Checker","paras":["Select a local audio file and optional cover image. Review format, estimated loudness, clipping, silence and image dimensions."]},{"h":"Tips and limitations","paras":["The checklist is a preparation aid, not approval by a distributor. Check your target service’s current requirements."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","The checklist is a preparation aid, not approval by a distributor. Check your target service’s current requirements."]]},{"slug":"canvas-video-maker","name":"Canvas Video Maker","type":"canvasvideo","cat":"Video","blurb":"Make a looping canvas-style video from artwork and audio.","title":"Canvas Video Maker — Free Online Tool | UseSuno","desc":"Make a looping canvas-style video from artwork and audio. Free, no sign-up, and your files never leave your browser.","quick":"Make a looping canvas-style video from artwork and audio. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use Canvas Video Maker","paras":["Load your cover image, choose a vertical animation and duration; optionally load your own audio. Preview and export a supported video format."]},{"h":"Tips and limitations","paras":["Use artwork you own or have permission to use. Confirm file type, dimensions and loop length against your platform’s actual requirements."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Use artwork you own or have permission to use. Confirm file type, dimensions and loop length against your platform’s actual requirements."]]},{"slug":"rhyme-syllable-checker","name":"Rhyme & Syllable Checker","type":"rhyme","cat":"Lyrics","blurb":"Count syllables per line and spot end-rhyme patterns in your lyrics.","title":"Rhyme & Syllable Checker — Free Online Tool | UseSuno","desc":"Count syllables per line and spot end-rhyme patterns in your lyrics. Free, no sign-up, and your files never leave your browser.","quick":"Count syllables per line and spot end-rhyme patterns in your lyrics. Everything runs locally in your browser, so nothing is uploaded and there is no queue.","sections":[{"h":"How to use Rhyme & Syllable Checker","paras":["Enter lyric lines and analyze estimated syllable counts and rhyme groupings. Inspect unusual lengths and endings."]},{"h":"Tips and limitations","paras":["Rhyme and syllables depend on pronunciation, dialect and musical phrasing. Treat the output as a drafting aid."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Rhyme and syllables depend on pronunciation, dialect and musical phrasing. Treat the output as a drafting aid."]]},{"slug":"lyrics-tag-remover","name":"Lyrics Tag Remover","type":"tagremover","cat":"Lyrics","blurb":"Remove section labels and optional stage cues from lyric text.","title":"Lyrics Tag Remover — Free Browser Tool | UseSuno","desc":"Remove section labels and optional stage cues from lyric text. Independent browser utility.","quick":"Remove section labels and optional stage cues from lyric text.","sections":[{"h":"How to use Lyrics Tag Remover","paras":["Paste a lyric with section labels, choose whether to remove additional cues, and copy the cleaned text."]},{"h":"Tips and limitations","paras":["Review the result before publishing: parenthetical text can be intended sung lyrics rather than a production cue."]},{"h":"Privacy","paras":["The utility operates on your device using the supplied text or files. Keep a copy of your originals. Browser and device support determine the available processing options."]}],"faq":[["Do I need an account?","No UseSuno account is needed for this tool."],["Do files leave my device?","The local tool does not upload your selected files."],["What if an output is not supported?","Review the result before publishing: parenthetical text can be intended sung lyrics rather than a production cue."]]}]
+[
+ {
+  "slug": "lyrics-mv",
+  "name": "Lyrics MV Studio",
+  "type": "mv",
+  "cat": "Video",
+  "blurb": "Turn your local audio and timed lyric lines into a lyric video with visual styles.",
+  "title": "Lyrics MV Studio: free online tool | UseSuno",
+  "desc": "Make a lyric video from your own song, timed lines and a picture, rendered on your device. Free in your browser.",
+  "quick": "Make a lyric video from your own song, timed lines and a picture, rendered on your device.",
+  "sections": [
+   {
+    "h": "How to use Lyrics MV Studio",
+    "steps": [
+     "Add the audio and load or paste LRC or SRT lyrics.",
+     "Choose the shape, colours, background and text style.",
+     "Scrub to a few lines to check timing, then export."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Export records in real time, so keep the tab open and visible until it ends."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Which video format will I get?",
+    "Whatever your browser can record, usually WebM in Chrome and Edge and MP4 in some others."
+   ],
+   [
+    "Can I finish it later?",
+    "Yes. Save the project file and load it again, then re-select your audio and picture."
+   ]
+  ]
+ },
+ {
+  "slug": "builder",
+  "name": "Suno Prompt Builder",
+  "type": "builder",
+  "cat": "Prompt",
+  "blurb": "Build a Style prompt from genre, instruments, mood, vocals, production, groove, song arc and harmony.",
+  "title": "Suno Prompt Builder: free online tool | UseSuno",
+  "desc": "Write a Style prompt by choosing directions for genre, instruments, mood, voice, production, groove, arc and harmony.",
+  "quick": "Write a Style prompt by choosing directions for genre, instruments, mood, voice, production, groove, arc and harmony.",
+  "sections": [
+   {
+    "h": "How to use Suno Prompt Builder",
+    "steps": [
+     "Pick chips or type your own words under each direction.",
+     "Switch between the labelled and the sentence version.",
+     "Edit the result freely and copy it into Suno's Style box."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "You do not need all eight. Four clear directions often beat eight vague ones."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Can I start from a prompt I already have?",
+    "Paste it into the starting prompt box, or open one from the style library with Open in builder."
+   ],
+   [
+    "Does it call Suno?",
+    "No. It only writes text for you to paste."
+   ]
+  ]
+ },
+ {
+  "slug": "diff",
+  "name": "Lyrics Text Diff",
+  "type": "diff",
+  "cat": "Lyrics",
+  "blurb": "Compare two lyric drafts line by line to see wording, length and structural differences.",
+  "title": "Lyrics Text Diff: free online tool | UseSuno",
+  "desc": "Put two lyric drafts side by side and see which lines changed, moved in length or vanished. Free in your browser.",
+  "quick": "Put two lyric drafts side by side and see which lines changed, moved in length or vanished.",
+  "sections": [
+   {
+    "h": "How to use Lyrics Text Diff",
+    "steps": [
+     "Paste the old draft on the left and the new one on the right.",
+     "Turn on Changed lines only to skip what stayed the same.",
+     "Read the syllable difference for lines you need to sing to the same melody."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "A large syllable jump in a changed line is the usual reason a regenerated verse sounds rushed."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Does it compare words or lines?",
+    "Lines, keeping their order, so repeated choruses are not merged."
+   ]
+  ]
+ },
+ {
+  "slug": "profile-downloader",
+  "name": "Creator Insights",
+  "type": "creator",
+  "cat": "Inspect",
+  "blurb": "Summarize a creator catalog from imported public metadata: track lengths, tags and style trends.",
+  "title": "Creator Insights: free online tool | UseSuno",
+  "desc": "Turn a list of songs you export or type into totals: lengths, common style tags and a track table. Free in your browser.",
+  "quick": "Turn a list of songs you export or type into totals: lengths, common style tags and a track table.",
+  "sections": [
+   {
+    "h": "How to use Creator Insights",
+    "steps": [
+     "Paste JSON or CSV with columns such as title, duration and tags.",
+     "Press Analyze metadata.",
+     "Read the leading styles and average length."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "It does not fetch anything from Suno. A profile link alone contains no data it can read."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "What columns should my CSV have?",
+    "title, duration in seconds and tags are enough. artist, id and date are read when present."
+   ],
+   [
+    "Does it download songs?",
+    "No."
+   ]
+  ]
+ },
+ {
+  "slug": "parser",
+  "name": "Song Inspector",
+  "type": "song-inspector",
+  "cat": "Inspect",
+  "blurb": "Read song details from metadata you provide or analyze an audio file from your device.",
+  "title": "Song Inspector: free online tool | UseSuno",
+  "desc": "Check the details of one song from metadata you paste, or measure an audio file from your own device. Free in your browser.",
+  "quick": "Check the details of one song from metadata you paste, or measure an audio file from your own device.",
+  "sections": [
+   {
+    "h": "How to use Song Inspector",
+    "steps": [
+     "Paste the song data, or choose the audio file below.",
+     "Read title, length, tags or sample rate, channels and peak.",
+     "For a deeper read of the audio, open Song check."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "A Suno link can be checked for the right shape, but its page is not fetched."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Why can't it read a link directly?",
+    "That needs a server that is allowed to request the data. This site runs entirely in your browser."
+   ]
+  ]
+ },
+ {
+  "slug": "formatter",
+  "name": "Structure Tag Helper",
+  "type": "formatter",
+  "cat": "Lyrics",
+  "blurb": "Insert standard section labels, clean spacing and flag unrecognized structure tags.",
+  "title": "Structure Tag Helper: free online tool | UseSuno",
+  "desc": "Insert section tags where you want them and catch unusual names before Suno does. Free in your browser.",
+  "quick": "Insert section tags where you want them and catch unusual names before Suno does.",
+  "sections": [
+   {
+    "h": "How to use Structure Tag Helper",
+    "steps": [
+     "Paste your lyrics and click where a section starts.",
+     "Press a tag button to insert it on its own line.",
+     "Use Tidy spacing, then copy."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "An unrecognized label is not always wrong, but a plain one is followed more reliably."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Can it convert Chinese or Japanese tags?",
+    "Use the Lyrics Tag Normalizer for that."
+   ]
+  ]
+ },
+ {
+  "slug": "timing",
+  "name": "Duration Estimator",
+  "type": "timing",
+  "cat": "Lyrics",
+  "blurb": "Estimate singing time from syllables and pace, with per-section measurements.",
+  "title": "Duration Estimator: free online tool | UseSuno",
+  "desc": "Estimate how long your lyric takes to sing, section by section, before you spend credits. Free in your browser.",
+  "quick": "Estimate how long your lyric takes to sing, section by section, before you spend credits.",
+  "sections": [
+   {
+    "h": "How to use Duration Estimator",
+    "steps": [
+     "Paste lyrics with section tags.",
+     "Choose a pace from ballad to dense rap and the pause per line.",
+     "See which section is eating the time."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "The estimate counts singing only. Intros, solos and outros add to the real length."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "How close is it?",
+    "Treat it as a planning guide. Held notes and instrumental gaps can stretch a song well beyond it."
+   ]
+  ]
+ },
+ {
+  "slug": "normalize",
+  "name": "Lyrics Tag Normalizer",
+  "type": "cleaner",
+  "cat": "Lyrics",
+  "blurb": "Map multilingual section labels into familiar English tags while keeping lyric lines intact.",
+  "title": "Lyrics Tag Normalizer: free online tool | UseSuno",
+  "desc": "Turn section labels written in other languages into the English tags Suno knows. Free in your browser.",
+  "quick": "Turn section labels written in other languages into the English tags Suno knows.",
+  "sections": [
+   {
+    "h": "How to use Lyrics Tag Normalizer",
+    "steps": [
+     "Paste lyrics with tags such as 副歌, サビ or Estribillo.",
+     "Check the converted text and the list of labels to review.",
+     "Copy the result."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Only label lines change. Your lyric lines stay exactly as written."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Which languages are covered?",
+    "Common labels in Chinese, Japanese, Korean, Spanish, French, Portuguese, German and Russian."
+   ]
+  ]
+ },
+ {
+  "slug": "exclude",
+  "name": "Exclude Styles Generator",
+  "type": "exclude",
+  "cat": "Prompt",
+  "blurb": "Choose genres, instruments, production traits and voices to avoid; copy an exclusion list.",
+  "title": "Exclude Styles Generator: free online tool | UseSuno",
+  "desc": "Build a clean list for Suno's Exclude field by tapping the sounds you do not want. Free in your browser.",
+  "quick": "Build a clean list for Suno's Exclude field by tapping the sounds you do not want.",
+  "sections": [
+   {
+    "h": "How to use Exclude Styles Generator",
+    "steps": [
+     "Tap genres, instruments, voices and mix traits.",
+     "Add anything of your own.",
+     "Copy and paste into Exclude under advanced options."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Exclude a few concrete things. A very long list is more likely to be partly ignored."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Should I add 'no' before each word?",
+    "Not for the Exclude field. The option is there for tools that expect it."
+   ]
+  ]
+ },
+ {
+  "slug": "random",
+  "name": "Random Style Generator",
+  "type": "random",
+  "cat": "Prompt",
+  "blurb": "Roll a new five-pillar Style idea, lock selected choices and reroll the others.",
+  "title": "Random Style Generator: free online tool | UseSuno",
+  "desc": "Roll a fresh Style idea when you are stuck, and lock the parts you like. Free in your browser.",
+  "quick": "Roll a fresh Style idea when you are stuck, and lock the parts you like.",
+  "sections": [
+   {
+    "h": "How to use Random Style Generator",
+    "steps": [
+     "Press Roll new style.",
+     "Lock the directions worth keeping.",
+     "Reroll the others until one surprises you, then copy."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Odd pairs are the point. Try one before judging it on paper."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Is it random every time?",
+    "Yes, from a fixed set of words, and it avoids repeating the value it just showed."
+   ]
+  ]
+ },
+ {
+  "slug": "cleaner",
+  "name": "Style String Cleaner",
+  "type": "normalize",
+  "cat": "Prompt",
+  "blurb": "Remove duplicate tags, trim excess wording and check a Style prompt against your character budget.",
+  "title": "Style String Cleaner: free online tool | UseSuno",
+  "desc": "Tidy a long Style line: remove repeats and empty praise, and fit a character budget. Free in your browser.",
+  "quick": "Tidy a long Style line: remove repeats and empty praise, and fit a character budget.",
+  "sections": [
+   {
+    "h": "How to use Style String Cleaner",
+    "steps": [
+     "Paste the Style text.",
+     "Choose what to remove and set the budget.",
+     "Copy the cleaned line."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "When the budget is tight, whole phrases are dropped from the end, so lead with what matters."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Will it rewrite my ideas?",
+    "No. It only removes and reformats."
+   ]
+  ]
+ },
+ {
+  "slug": "lyrics-timestamp",
+  "name": "Lyrics Timestamp",
+  "type": "timestamp",
+  "cat": "Lyrics",
+  "blurb": "Sync lyric lines to your own audio and export timed text in LRC, SRT or VTT.",
+  "title": "Lyrics Timestamp: free online tool | UseSuno",
+  "desc": "Tap along to your song to give every line, or every word, a time, then export subtitles. Free in your browser.",
+  "quick": "Tap along to your song to give every line, or every word, a time, then export subtitles.",
+  "sections": [
+   {
+    "h": "How to use Lyrics Timestamp",
+    "steps": [
+     "Load your audio and paste the lyrics.",
+     "Play and mark each line as it starts.",
+     "Fix any times, then export LRC, SRT or VTT, or write the lyrics into an MP3."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Do a first pass without stopping, then correct the few lines that drifted."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Can it time single words?",
+    "Yes, switch to word mode for karaoke-style timing."
+   ],
+   [
+    "Is my work saved?",
+    "Your draft is kept in this browser; download a copy for anything important."
+   ]
+  ]
+ },
+ {
+  "slug": "mp3-tag-editor",
+  "name": "MP3 Tag Editor",
+  "type": "id3",
+  "cat": "Audio",
+  "blurb": "View and edit the title, artist and album tags inside an MP3 file.",
+  "title": "MP3 Tag Editor: free online tool | UseSuno",
+  "desc": "Name your files properly: title, artist, album, lyrics and cover art in MP3, WAV, FLAC and M4A. Free in your browser.",
+  "quick": "Name your files properly: title, artist, album, lyrics and cover art in MP3, WAV, FLAC and M4A.",
+  "sections": [
+   {
+    "h": "How to use MP3 Tag Editor",
+    "steps": [
+     "Choose the file.",
+     "Edit the fields and add a square cover.",
+     "Save the updated copy."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Players read different tags, so check the copy in the app you care about. Your original file is not changed."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Does editing tags change the sound?",
+    "No, the audio data is copied as it is."
+   ],
+   [
+    "Which cover size should I use?",
+    "A large square such as 3000 by 3000 is a safe choice for distributors."
+   ]
+  ]
+ },
+ {
+  "slug": "tap-bpm",
+  "name": "Tap BPM Counter",
+  "type": "tapbpm",
+  "cat": "Audio",
+  "blurb": "Tap along to any song to measure its tempo in beats per minute.",
+  "title": "Tap BPM Counter: free online tool | UseSuno",
+  "desc": "Find a song's tempo by tapping the beat with your mouse, finger or space bar. Free in your browser.",
+  "quick": "Find a song's tempo by tapping the beat with your mouse, finger or space bar.",
+  "sections": [
+   {
+    "h": "How to use Tap BPM Counter",
+    "steps": [
+     "Play the song anywhere.",
+     "Tap once per beat for at least eight beats.",
+     "Use half or double time if the number feels wrong."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Pause for three seconds and the next tap starts a new count."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Why does it read double what I expect?",
+    "You are probably tapping twice per beat. Press the half-time button."
+   ]
+  ]
+ },
+ {
+  "slug": "bpm-key-finder",
+  "name": "BPM & Key Finder",
+  "type": "bpmkey",
+  "cat": "Audio",
+  "blurb": "Estimate tempo and musical key from an audio file, analysed locally.",
+  "title": "BPM & Key Finder: free online tool | UseSuno",
+  "desc": "Estimate tempo, musical key and Camelot code from the audio itself. Free in your browser.",
+  "quick": "Estimate tempo, musical key and Camelot code from the audio itself.",
+  "sections": [
+   {
+    "h": "How to use BPM & Key Finder",
+    "steps": [
+     "Choose a song file.",
+     "Press Analyze tempo and key.",
+     "Compare the alternate tempo readings if the main one feels off."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Songs with a steady beat and clear chords read best. Treat the result as a strong guess."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "What is a Camelot code?",
+    "A number and letter DJs use to find keys that mix smoothly."
+   ],
+   [
+    "How long should the file be?",
+    "At least a few seconds; a full song gives a better key estimate."
+   ]
+  ]
+ },
+ {
+  "slug": "audio-converter",
+  "name": "Audio Converter",
+  "type": "convert",
+  "cat": "Audio",
+  "blurb": "Convert audio between MP3 and WAV in your browser.",
+  "title": "Audio Converter: free online tool | UseSuno",
+  "desc": "Convert a batch of audio files to MP3 or WAV with the sample rate and channels you choose. Free in your browser.",
+  "quick": "Convert a batch of audio files to MP3 or WAV with the sample rate and channels you choose.",
+  "sections": [
+   {
+    "h": "How to use Audio Converter",
+    "steps": [
+     "Add one or several files.",
+     "Pick the output format and settings.",
+     "Convert, then save each file or all of them as a ZIP."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Converting a lossy file to WAV makes it bigger, not better."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Which inputs work?",
+    "MP3 and WAV everywhere; M4A, FLAC and OGG when your browser can decode them."
+   ]
+  ]
+ },
+ {
+  "slug": "m4a-to-mp3",
+  "name": "M4A to MP3 Converter",
+  "type": "convert",
+  "cat": "Audio",
+  "blurb": "Convert an M4A recording or song export to MP3.",
+  "title": "M4A to MP3 Converter: free online tool | UseSuno",
+  "desc": "Turn M4A files into MP3 so they play in apps and editors that expect it. Free in your browser.",
+  "quick": "Turn M4A files into MP3 so they play in apps and editors that expect it.",
+  "sections": [
+   {
+    "h": "How to use M4A to MP3 Converter",
+    "steps": [
+     "Add your M4A files.",
+     "Choose a bitrate, 192 kbps or higher for music.",
+     "Convert and download."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "This re-encodes lossy audio, so pick a generous bitrate and keep the originals."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Are tags kept?",
+    "Common tags and cover art are carried over to MP3 when they can be read."
+   ]
+  ]
+ },
+ {
+  "slug": "wav-to-mp3",
+  "name": "WAV to MP3 Converter",
+  "type": "convert",
+  "cat": "Audio",
+  "blurb": "Compress a WAV file to MP3 at the bitrate you choose.",
+  "title": "WAV to MP3 Converter: free online tool | UseSuno",
+  "desc": "Shrink large WAV masters into MP3 copies for sharing. Free in your browser.",
+  "quick": "Shrink large WAV masters into MP3 copies for sharing.",
+  "sections": [
+   {
+    "h": "How to use WAV to MP3 Converter",
+    "steps": [
+     "Add one or more WAV files.",
+     "Choose the bitrate: 320 for quality, 128 for small size.",
+     "Convert and save, or take the ZIP."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Keep the WAV. It is the version distributors and editors want."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "How much smaller will it be?",
+    "A 192 kbps MP3 is roughly a seventh of the size of CD-quality WAV."
+   ]
+  ]
+ },
+ {
+  "slug": "mp3-to-wav",
+  "name": "MP3 to WAV Converter",
+  "type": "convertwav",
+  "cat": "Audio",
+  "blurb": "Decode an MP3 into an uncompressed WAV file for editing.",
+  "title": "MP3 to WAV Converter: free online tool | UseSuno",
+  "desc": "Decode an MP3 into WAV for editors, video software or hardware that needs it. Free in your browser.",
+  "quick": "Decode an MP3 into WAV for editors, video software or hardware that needs it.",
+  "sections": [
+   {
+    "h": "How to use MP3 to WAV Converter",
+    "steps": [
+     "Add your MP3 files.",
+     "Choose 16-bit, 24-bit or float.",
+     "Convert and download."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "The sound is the same as the MP3. Lost detail does not return."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Which bit depth should I pick?",
+    "16-bit suits most uses; choose 24 or float if you will keep processing."
+   ]
+  ]
+ },
+ {
+  "slug": "audio-trimmer",
+  "name": "Audio Trimmer",
+  "type": "trim",
+  "cat": "Audio",
+  "blurb": "Cut the start and end of an audio file and export the section you keep.",
+  "title": "Audio Trimmer: free online tool | UseSuno",
+  "desc": "Cut dead air, shorten an intro or remove a section, with fades and a waveform you can drag. Free in your browser.",
+  "quick": "Cut dead air, shorten an intro or remove a section, with fades and a waveform you can drag.",
+  "sections": [
+   {
+    "h": "How to use Audio Trimmer",
+    "steps": [
+     "Add the song and drag the two markers on the waveform.",
+     "Choose keep or remove, and set fades.",
+     "Preview, then export MP3 or WAV."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "A fade of a few hundredths of a second hides the click at a hard cut."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Can I cut a part out of the middle?",
+    "Yes, choose Remove selected audio and the two sides are joined."
+   ],
+   [
+    "Will quality drop?",
+    "WAV export keeps the decoded samples. MP3 export encodes again."
+   ]
+  ]
+ },
+ {
+  "slug": "audio-normalizer",
+  "name": "Audio Normalizer",
+  "type": "normalize-audio",
+  "cat": "Audio",
+  "blurb": "Bring a quiet or loud file to a consistent peak level.",
+  "title": "Audio Normalizer: free online tool | UseSuno",
+  "desc": "Set your track to a target loudness or peak so it does not jump out or disappear in a playlist. Free in your browser.",
+  "quick": "Set your track to a target loudness or peak so it does not jump out or disappear in a playlist.",
+  "sections": [
+   {
+    "h": "How to use Audio Normalizer",
+    "steps": [
+     "Add the file and read its current level.",
+     "Choose loudness, peak or manual gain.",
+     "Preview both versions, then export."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "It raises or lowers the whole track. It does not compress, so a very dynamic song may stop short of the target to avoid clipping."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "What target should I use?",
+    "Around -14 LUFS with a -1 dB peak is a common starting point for streaming."
+   ]
+  ]
+ },
+ {
+  "slug": "mp3-bitrate-converter",
+  "name": "MP3 Bitrate Converter",
+  "type": "bitrate",
+  "cat": "Audio",
+  "blurb": "Re-encode an MP3 at a lower or higher bitrate.",
+  "title": "MP3 Bitrate Converter: free online tool | UseSuno",
+  "desc": "Re-encode MP3s at another bitrate to meet an upload size limit. Free in your browser.",
+  "quick": "Re-encode MP3s at another bitrate to meet an upload size limit.",
+  "sections": [
+   {
+    "h": "How to use MP3 Bitrate Converter",
+    "steps": [
+     "Add the MP3 files.",
+     "Choose the new bitrate.",
+     "Convert and save."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Raising the bitrate cannot add quality; lowering it removes some. Start from the best copy you have."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "How big will the result be?",
+    "Roughly the bitrate times the length: 128 kbps is about a megabyte a minute."
+   ]
+  ]
+ },
+ {
+  "slug": "lrc-to-srt",
+  "name": "LRC to SRT Converter",
+  "type": "lrcsrt",
+  "cat": "Lyrics",
+  "blurb": "Convert synced LRC lyrics into SRT subtitles.",
+  "title": "LRC to SRT Converter: free online tool | UseSuno",
+  "desc": "Convert synced LRC lyrics into SRT subtitles for video editors. Free in your browser.",
+  "quick": "Convert synced LRC lyrics into SRT subtitles for video editors.",
+  "sections": [
+   {
+    "h": "How to use LRC to SRT Converter",
+    "steps": [
+     "Paste or open the LRC file.",
+     "Shift the timing if the video starts later, and set the last line's length.",
+     "Download the SRT."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "LRC has no end times, so each line lasts until the next one starts."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Are word-level times kept?",
+    "SRT shows whole lines; the word marks are removed."
+   ]
+  ]
+ },
+ {
+  "slug": "srt-to-lrc",
+  "name": "SRT to LRC Converter",
+  "type": "srtlrc",
+  "cat": "Lyrics",
+  "blurb": "Convert SRT subtitles into synced LRC lyrics.",
+  "title": "SRT to LRC Converter: free online tool | UseSuno",
+  "desc": "Turn SRT subtitles back into LRC lyrics for music players. Free in your browser.",
+  "quick": "Turn SRT subtitles back into LRC lyrics for music players.",
+  "sections": [
+   {
+    "h": "How to use SRT to LRC Converter",
+    "steps": [
+     "Paste or open the SRT file.",
+     "Choose whether to join multi-line cues and mark pauses.",
+     "Download the LRC."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "A blank timed line is added where there is a long gap, so players clear the previous lyric."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "What about formatting tags?",
+    "Lines that are only formatting tags are dropped."
+   ]
+  ]
+ },
+ {
+  "slug": "lrc-to-txt",
+  "name": "LRC to TXT Converter",
+  "type": "lrctxt",
+  "cat": "Lyrics",
+  "blurb": "Strip timestamps from LRC lyrics to get plain text.",
+  "title": "LRC to TXT Converter: free online tool | UseSuno",
+  "desc": "Strip the time stamps from an LRC file and get the plain lyric. Free in your browser.",
+  "quick": "Strip the time stamps from an LRC file and get the plain lyric.",
+  "sections": [
+   {
+    "h": "How to use LRC to TXT Converter",
+    "steps": [
+     "Paste or open the file.",
+     "Choose whether to remove metadata and extra blank lines.",
+     "Copy or download the text."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Useful for posting lyrics in a description or starting a new draft."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Is section spacing kept?",
+    "Single blank lines stay; runs of them are collapsed."
+   ]
+  ]
+ },
+ {
+  "slug": "audio-joiner",
+  "name": "Audio Joiner",
+  "type": "join",
+  "cat": "Audio",
+  "blurb": "Join two or more audio files into one continuous track.",
+  "title": "Audio Joiner: free online tool | UseSuno",
+  "desc": "Join parts, extensions or an intro into one file, with gaps or crossfades. Free in your browser.",
+  "quick": "Join parts, extensions or an intro into one file, with gaps or crossfades.",
+  "sections": [
+   {
+    "h": "How to use Audio Joiner",
+    "steps": [
+     "Add two or more files and put them in order.",
+     "Choose the transition, per join if you like.",
+     "Export the joined track."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Crossfades suit ambient and dance material. For vocals, a clean join at a bar line is usually better."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Can it match the volume of the parts?",
+    "Yes, tick Match estimated track loudness."
+   ]
+  ]
+ },
+ {
+  "slug": "ringtone-maker",
+  "name": "Ringtone Maker",
+  "type": "ringtone",
+  "cat": "Audio",
+  "blurb": "Cut a short, faded section of a song as a phone ringtone.",
+  "title": "Ringtone Maker: free online tool | UseSuno",
+  "desc": "Cut your favourite few seconds into a phone ringtone with soft fades. Free in your browser.",
+  "quick": "Cut your favourite few seconds into a phone ringtone with soft fades.",
+  "sections": [
+   {
+    "h": "How to use Ringtone Maker",
+    "steps": [
+     "Add the song and drag the markers around the hook.",
+     "Keep it to 40 seconds or less and set the fades.",
+     "Export M4R for iPhone where offered, or MP3 for Android."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "M4R export needs a browser that can record AAC audio. If it is missing, make the MP3 and convert on your computer."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "How do I add it to my iPhone?",
+    "Move the M4R to the phone with Finder or iTunes, or make it in GarageBand from the file."
+   ]
+  ]
+ },
+ {
+  "slug": "cover-art-resizer",
+  "name": "Cover Art Resizer",
+  "type": "cover",
+  "cat": "Image",
+  "blurb": "Resize cover artwork to exact square sizes for distributors and players.",
+  "title": "Cover Art Resizer: free online tool | UseSuno",
+  "desc": "Make a square cover at the size a distributor or player asks for. Free in your browser.",
+  "quick": "Make a square cover at the size a distributor or player asks for.",
+  "sections": [
+   {
+    "h": "How to use Cover Art Resizer",
+    "steps": [
+     "Add your picture.",
+     "Crop or pad it to square and pick the size.",
+     "Export JPG or PNG under your size limit."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Upscaling a small picture makes it softer. Start with the largest version."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "What size do stores want?",
+    "3000 by 3000 pixels is widely accepted; check your distributor's rules."
+   ]
+  ]
+ },
+ {
+  "slug": "song-description-generator",
+  "name": "Song Description Generator",
+  "type": "description",
+  "cat": "Lyrics",
+  "blurb": "Draft social posts and video descriptions using your own title, credits and song details.",
+  "title": "Song Description Generator: free online tool | UseSuno",
+  "desc": "Draft a release post or video description from your own title, credits and notes. Free in your browser.",
+  "quick": "Draft a release post or video description from your own title, credits and notes.",
+  "sections": [
+   {
+    "h": "How to use Song Description Generator",
+    "steps": [
+     "Enter the title and the details you want mentioned.",
+     "Choose where it will be posted.",
+     "Edit the draft and copy it."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "It is a template that arranges your facts, so add one line only you could write."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Is AI writing this?",
+    "No. It fills a structure with what you type, on your device."
+   ]
+  ]
+ },
+ {
+  "slug": "slowed-reverb",
+  "name": "Slowed + Reverb Maker",
+  "type": "slowed",
+  "cat": "Audio",
+  "blurb": "Slow a track down and add spacious reverb, then export it.",
+  "title": "Slowed + Reverb Maker: free online tool | UseSuno",
+  "desc": "Make a slowed and reverb or a sped-up version, preview it and export. Free in your browser.",
+  "quick": "Make a slowed and reverb or a sped-up version, preview it and export.",
+  "sections": [
+   {
+    "h": "How to use Slowed + Reverb Maker",
+    "steps": [
+     "Add your song.",
+     "Pick a preset or set speed, reverb and bass.",
+     "Preview, then export."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Changing speed changes pitch too, which is part of the sound."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Can I release this version?",
+    "Only if you hold the rights to the song."
+   ]
+  ]
+ },
+ {
+  "slug": "spectrogram-viewer",
+  "name": "Spectrogram Viewer",
+  "type": "spectrogram",
+  "cat": "Audio",
+  "blurb": "See the frequency content of an audio file over time.",
+  "title": "Spectrogram Viewer: free online tool | UseSuno",
+  "desc": "See which frequencies are present over time and spot a low ceiling, hum or harshness. Free in your browser.",
+  "quick": "See which frequencies are present over time and spot a low ceiling, hum or harshness.",
+  "sections": [
+   {
+    "h": "How to use Spectrogram Viewer",
+    "steps": [
+     "Add a file.",
+     "Choose the FFT size and frequency range.",
+     "Look for a flat cut-off line or constant horizontal stripes."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "A sharp edge around 16 kHz usually means the audio was compressed earlier."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "What does FFT size change?",
+    "Larger values show pitch more finely; smaller ones show timing more finely."
+   ]
+  ]
+ },
+ {
+  "slug": "lufs-meter",
+  "name": "LUFS Meter",
+  "type": "lufs",
+  "cat": "Audio",
+  "blurb": "Analyze an audio file for loudness and peak estimates, then compare with streaming targets.",
+  "title": "LUFS Meter: free online tool | UseSuno",
+  "desc": "Read integrated loudness, loudness range and peak, with a graph over time. Free in your browser.",
+  "quick": "Read integrated loudness, loudness range and peak, with a graph over time.",
+  "sections": [
+   {
+    "h": "How to use LUFS Meter",
+    "steps": [
+     "Add a track.",
+     "Measure it.",
+     "Compare with the target you are releasing to."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "These are careful estimates for planning, not a certified broadcast meter."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "What is loudness range?",
+    "How much the level moves between quiet and loud parts."
+   ]
+  ]
+ },
+ {
+  "slug": "distribution-checker",
+  "name": "Distribution Checker",
+  "type": "distribution",
+  "cat": "Release",
+  "blurb": "Inspect your audio and optional cover art before distributing a track.",
+  "title": "Distribution Checker: free online tool | UseSuno",
+  "desc": "Run a pre-release checklist on your audio and cover before you upload to a distributor. Free in your browser.",
+  "quick": "Run a pre-release checklist on your audio and cover before you upload to a distributor.",
+  "sections": [
+   {
+    "h": "How to use Distribution Checker",
+    "steps": [
+     "Add the song and, if you have it, the cover.",
+     "Fill in title and artist.",
+     "Work through the items marked for attention."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Distributors have their own rules that change; this catches the common technical problems only."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Does a pass mean it will be accepted?",
+    "No. Rights, metadata and each service's policy are checked by them."
+   ]
+  ]
+ },
+ {
+  "slug": "canvas-video-maker",
+  "name": "Canvas Video Maker",
+  "type": "canvasvideo",
+  "cat": "Video",
+  "blurb": "Make a looping canvas-style video from artwork and audio.",
+  "title": "Canvas Video Maker: free online tool | UseSuno",
+  "desc": "Turn cover art into a short vertical loop with gentle motion, with or without sound. Free in your browser.",
+  "quick": "Turn cover art into a short vertical loop with gentle motion, with or without sound.",
+  "sections": [
+   {
+    "h": "How to use Canvas Video Maker",
+    "steps": [
+     "Add a picture and choose a movement.",
+     "Set a length of a few seconds.",
+     "Preview and export."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Keep the subject in the middle; app buttons cover the edges."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "What shape is it?",
+    "A tall 9:16 frame, suited to Spotify Canvas and short-video apps."
+   ]
+  ]
+ },
+ {
+  "slug": "rhyme-syllable-checker",
+  "name": "Rhyme & Syllable Checker",
+  "type": "rhyme",
+  "cat": "Lyrics",
+  "blurb": "Count syllables per line and spot end-rhyme patterns in your lyrics.",
+  "title": "Rhyme & Syllable Checker: free online tool | UseSuno",
+  "desc": "Count syllables per line and see the rhyme pattern, so lines sit on the melody. Free in your browser.",
+  "quick": "Count syllables per line and see the rhyme pattern, so lines sit on the melody.",
+  "sections": [
+   {
+    "h": "How to use Rhyme & Syllable Checker",
+    "steps": [
+     "Paste your lyric with section tags.",
+     "Read the syllable count and rhyme letter beside each line.",
+     "Rework lines that stick out from their neighbours."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Counting is built for English spelling and is approximate for names and slang."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "What do the letters mean?",
+    "Lines with the same letter in a section end on matching sounds."
+   ]
+  ]
+ },
+ {
+  "slug": "lyrics-tag-remover",
+  "name": "Lyrics Tag Remover",
+  "type": "tagremover",
+  "cat": "Lyrics",
+  "blurb": "Remove section labels and optional stage cues from lyric text.",
+  "title": "Lyrics Tag Remover: free online tool | UseSuno",
+  "desc": "Remove section tags and cues to get the clean words for a description or subtitle file. Free in your browser.",
+  "quick": "Remove section tags and cues to get the clean words for a description or subtitle file.",
+  "sections": [
+   {
+    "h": "How to use Lyrics Tag Remover",
+    "steps": [
+     "Paste the lyric.",
+     "Choose whether to remove bracket tags, parentheses and extra breaks.",
+     "Copy the text."
+    ]
+   },
+   {
+    "h": "Worth knowing",
+    "paras": [
+     "Leave parentheses on if they hold backing vocals you want to print."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Are full-width brackets handled?",
+    "Yes, including the forms used in Chinese and Japanese text."
+   ]
+  ]
+ }
+]

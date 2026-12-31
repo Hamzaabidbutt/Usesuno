@@ -1,35 +1,42 @@
 ---
 import Base from '../layouts/Base.astro';
-import ToolCard from '../components/ToolCard.astro';
+import SongDeck from '../components/SongDeck.astro';
+import ToolIcon from '../components/ToolIcon.astro';
 import groups from '../data/tool-groups.js';
 import pages from '../data/pages.json';
 const base=import.meta.env.BASE_URL.replace(/\/$/,'');
 const u=p=>base+p;
-const tasks=[['Build a prompt',[['Prompt Builder','/tools/builder/'],['Style library','/styles'],['Exclude sounds','/tools/exclude/']]],['Prepare your audio',[['Trim','/tools/audio-trimmer/'],['Normalize','/tools/audio-normalizer/'],['WAV to MP3','/tools/wav-to-mp3/']]],['Lyrics & video',[['Sync lyrics','/tools/lyrics-timestamp/'],['LRC to SRT','/tools/lrc-to-srt/'],['Lyric video','/tools/lyrics-mv/']]]];
-const articles=['practical-suno-prompt-workflow','write-suno-lyrics-song-structure','suno-vocal-prompt-framework','blend-genres-suno-clear-results','suno-arrangement-clearer-roles','repeatable-suno-prompt-testing-plan','suno-production-space-width-tone','troubleshoot-weak-suno-song-results'].map(s=>pages.find(p=>p.path==='/articles/'+s+'/')).filter(Boolean);
-const personas=[['Just getting started','Learn how genres, vocal instructions and lyric sections work together.','Start the Suno guide','/guide/getting-started/'],['Regular creators','Build prompts, compare lyrics, analyze local audio and prepare videos with focused utilities.','Browse all tools','/tools'],['Organized workflows','Explore prompt-library and backup workflows that help you keep track of versions.','Explore extension guides','/extensions/']];
-const resources=[['LEARN','Guide hub','Study prompt foundations, musical directions and troubleshooting.','/guide/'],['LIBRARY','Style prompts','Search original example prompts and refine the language.','/styles'],['BUILD','Tools hub','Choose tools for input text, audio files and subtitles.','/tools'],['REFERENCE','Suno features','Understand the main creation features and their limitations.','/features']];
-const faq=[['Is UseSuno part of Suno?','No. This is an independent educational site, not a Suno service.'],['Do I need an account for these tools?','The local browser tools work without a site account. Your local audio and lyrics stay on your device.'],['How should I use the Style field?','Describe audible qualities such as genre, texture, vocal delivery and production; use lyric fields for words and section labels.'],['Can I process audio from other sources?','Use audio you own or have permission to work with. The audio tools are not downloaders for third-party songs.'],['Why do results vary between generations?','Music generation is probabilistic. Compare multiple takes and revise one aspect at a time.'],['How do I find every tool?','Visit the tools directory to search by name, category or file type.']];
-const schemas=[{'@context':'https://schema.org','@type':'WebSite',name:'UseSuno',description:'Independent prompt guides and browser utilities'}];
+const featured={prompt:['builder','cleaner','exclude','random'],audio:['audio-trimmer','audio-normalizer','wav-to-mp3','bpm-key-finder'],lyrics:['lyrics-mv','lyrics-timestamp','lrc-to-srt','formatter'],inspect:['parser','profile-downloader']};
+const articles=pages.filter(p=>p.path.startsWith('/articles/')&&p.path!=='/articles/').slice(0,8);
+const faq=[['Is UseSuno made by Suno?','No. It is an independent site for people who make music with Suno, and Suno, Inc. does not run or endorse it.'],['Do my songs get uploaded?','No. The audio, image and lyric tools work inside your browser. Your files are not sent to us.'],['Does it cost anything?','The tools are free and need no account. Suno itself has its own plans and limits.'],['Can I use it offline?','Pages you have already opened are kept by your browser, so those tools keep working if the connection drops.'],['Can it download songs from Suno?','No. Download your songs from Suno with your own account, then bring the files here to edit them.']];
+const schemas=[{'@context':'https://schema.org','@type':'WebSite',name:'UseSuno',url:new URL(base+'/',Astro.site).href,description:'Free browser studio and guides for Suno creators'},{'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(f=>({'@type':'Question',name:f[0],acceptedAnswer:{'@type':'Answer',text:f[1]}}))}];
 ---
-<Base title="UseSuno: Suno AI Prompts, Guides & Tools" description="Learn practical Suno prompting with original guides, searchable style examples and 36 browser utilities for lyrics, audio and video." path="/" jsonLd={schemas} pageClass="home">
-<section class="hero-shell">
-<span class="eyebrow green">Suno prompts & workflow</span>
-<h1>Make better Suno prompts,<br/><span class="subline">finish your music with ease</span></h1>
-<p class="lede"><strong>UseSuno</strong> brings prompt-writing guides, Style examples and free browser tools together, from shaping your first idea to editing audio, syncing lyrics and preparing a lyric video.</p>
-<div class="hero-actions"><a class="btn" href={u('/tools')}>Explore free tools</a><a class="btn" href={u('/extensions/')}>Explore extensions</a></div>
-<div class="task-grid">{tasks.map(([name,links])=><div class="task-cell"><strong>{name}</strong>{links.map(([l,p])=><a href={u(p)}>{l}</a>)}</div>)}</div>
-<div class="pill-row">{[['Guide hub','/guide/'],['Style library','/styles'],['36 browser tools','/tools'],['Prompt Builder','/tools/builder/']].map(([l,p])=><a class="pill" href={u(p)}>{l}</a>)}</div>
-<div class="workflow-grid"><div class="workflow-card"><h2>One clear creation workflow</h2><ul><li>Learn the roles of Style instructions, song structure and lyrics.</li><li>Choose a useful Style example, then change only what you need.</li><li>Prepare your input, compare takes and keep your strongest results.</li></ul></div><div class="workflow-card"><h3>Why it helps</h3><ul><li>Clearer musical directions</li><li>More controlled revisions</li><li>Less repetitive editing</li></ul></div></div>
-<div class="task-grid" style="margin-top:15px">{[['Learn','Practical guides and vocabulary.'],['Build','Tools for prompt and audio tasks.'],['Reuse','Keep your best prompts organized.']].map(([a,b])=><div class="task-cell"><strong>{a}</strong><span class="small">{b}</span></div>)}</div>
+<Base title="UseSuno: free Suno studio tools, song check and prompt guides" description="Check a song's tempo, key and loudness, fix it, sync lyrics and build Style prompts. 36 free tools for Suno creators that run in your browser." path="/" jsonLd={schemas}>
+<section class="hero">
+<div>
+<h1>Finish the songs you make with Suno</h1>
+<p class="lede">Drop a track to see what is wrong with it, fix it, add timed lyrics and turn it into a video. Everything runs on your own device, free and without an account.</p>
+<div class="dz-actions"><a class="btn" href={u('/tools')}>See all 36 tools</a><a class="btn ghost" href={u('/tools/builder/')}>Build a Style prompt</a></div>
+</div>
+<SongDeck />
 </section>
-<section class="section-block"><span class="eyebrow">Start with your goal</span><h2>Built for your creative workflow</h2><p class="intro">Choose a starting point suited to your experience and the stage of your song.</p><div class="grid">{personas.map(([t,d,l,p])=><article class="card"><h3>{t}</h3><p>{d}</p><a href={u(p)}><strong>{l} →</strong></a></article>)}</div></section>
-<section class="section-block"><span class="eyebrow green">Free · in-browser</span><h2>Suno browser tools</h2><p class="intro">Prepare prompts, edit your own audio or organize timed lyrics. Browse all 36 utilities by task.</p>
-{groups.map(g=><div class="tool-group" data-home-group={g.key}><div class="group-heading"><span class="dot"></span><h3>{g.name}</h3><span class="tag">{g.tools.length} tools</span></div><div class="tools-grid">{g.tools.map((t,i)=><div data-home-extra={i>3?'true':undefined} hidden={i>3} style="min-width:0"><ToolCard tool={t} group={g.key}/></div>)}</div>{g.tools.length>4&&<button class="btn ghost show-group" data-show-group type="button" aria-expanded="false" data-total={g.tools.length}>Show all {g.tools.length}</button>}</div>)}
-<p style="text-align:center;margin-top:22px"><a class="btn" href={u('/tools')}>All tools with keyword filter →</a></p></section>
-<section class="section-block"><span class="eyebrow">Core resources</span><h2>From your first idea to a repeatable process</h2><p class="intro">Find the right learning material, then use a tool to put the advice into practice.</p><div class="grid">{resources.map(([k,t,d,p])=><a href={u(p)} class="tool-card"><span class="eyebrow">{k}</span><h3>{t}</h3><p>{d}</p><strong>Explore →</strong></a>)}</div></section>
-<section class="section-block"><span class="eyebrow">Creator field guide</span><h2>Practical Suno guides & articles</h2><p class="intro">Work through common creative decisions, including vocal direction, arrangement, structure and prompt testing.</p><div class="grid">{articles.map(a=><a class="tool-card" href={u(a.path)}><span class="eyebrow">Guide</span><h3>{a.h1}</h3><p>{a.desc}</p><strong>Read article →</strong></a>)}</div><a class="btn ghost" href={u('/articles/')}>All articles →</a></section>
-<section class="section-block"><span class="eyebrow">Workflow companion</span><h2>Keep prompts organized</h2><div class="workflow-grid"><div class="card"><div class="wave-preview" style="height:150px" aria-label="Abstract waveform illustration">{Array.from({length:80},(_,i)=><i style={'--h:'+(16+Math.sin(i*1.9)**2*100)+'px'}/>)}</div></div><div class="card"><h3>Prompt library and backup workflows</h3><p>Learn about optional third-party extensions and local alternatives. Extension guides are educational; they are not software developed by this site.</p><a class="btn" href={u('/extensions/')}>Explore extension guides</a></div></div></section>
-<section class="section-block"><h2>Common questions</h2>{faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}</section>
-<script>document.querySelectorAll('[data-show-group]').forEach(b=>b.addEventListener('click',()=>{const open=b.getAttribute('aria-expanded')==='true';b.closest('[data-home-group]').querySelectorAll('[data-home-extra]').forEach(c=>c.hidden=open);b.setAttribute('aria-expanded',String(!open));b.textContent=open?'Show all '+b.dataset.total:'Show fewer'}));</script>
+<section>
+<h2>Pick a job</h2>
+<div class="channels">{groups.map(g=><div class="channel" data-family={g.key}><h3>{g.hubName}</h3><p>{g.description}</p><ul>{featured[g.key].map(slug=>{const t=g.tools.find(x=>x.slug===slug);return <li><a href={u('/tools/'+t.slug+'/')}><ToolIcon slug={t.slug} size={19}/>{t.name}</a></li>})}{g.tools.length>4&&<li><a href={u('/tools')}>{g.tools.length-4} more in this group</a></li>}</ul></div>)}</div>
+</section>
+<section>
+<h2>From an idea to a finished release</h2>
+<ol class="flow">
+<li><h3>Write the brief</h3><p>Shape the Style text in the <a href={u('/tools/builder/')}>Prompt Builder</a> and mark sections with the <a href={u('/tools/formatter/')}>tag helper</a>.</p></li>
+<li><h3>Check the take</h3><p>Run <a href={u('/song-check/')}>Song check</a> on your download to catch level, silence and clipping problems.</p></li>
+<li><h3>Fix and tag it</h3><p><a href={u('/tools/audio-trimmer/')}>Trim</a>, <a href={u('/tools/audio-normalizer/')}>set the loudness</a> and <a href={u('/tools/mp3-tag-editor/')}>add your tags</a>. Each result can go straight to the next tool.</p></li>
+<li><h3>Show it</h3><p><a href={u('/tools/lyrics-timestamp/')}>Time the lyrics</a>, make a <a href={u('/tools/lyrics-mv/')}>lyric video</a> and size your <a href={u('/tools/cover-art-resizer/')}>cover art</a>.</p></li>
+</ol>
+</section>
+<section>
+<h2>Learn the parts that change the result</h2>
+<ul class="reading">{articles.map(a=><li><a href={u(a.path)}>{a.h1}</a><p>{a.desc}</p></li>)}</ul>
+<p><a href={u('/guide/')}>Open the guide hub</a> or <a href={u('/styles')}>browse the style library</a>.</p>
+</section>
+<section class="article"><h2>Common questions</h2>{faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}</section>
 </Base>

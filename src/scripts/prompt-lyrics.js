@@ -251,7 +251,8 @@ function mountBuilder(root){
   review.append(node('div',{},[node('strong',{text:display}),l]));
   const detail=node('details',{class:'pl-box',id:'pillar-'+id});detail.append(node('summary',{text:display}),item,chip.container);item.setAttribute('aria-label',display);root.append(detail);pillarNav.append(button(display,()=>{detail.open=true;detail.scrollIntoView({behavior:'smooth',block:'center'});item.focus({preventScroll:true})}));
  }
- root.insertBefore(box(node('h3',{text:'Review your directions'}),review),root.querySelector('#pillar-genre'));refresh();
+ root.insertBefore(box(node('h3',{text:'Review your directions'}),review),root.querySelector('#pillar-genre'));
+ const incoming=new URLSearchParams(location.search).get('style');if(incoming){base=incoming.slice(0,1000).trim();baseField.value=base;}refresh();
 }
 function mountRandom(root){
  const state=PILLARS.slice(0,5).map(([id,label,,choices])=>({id,label,choices,value:'',lock:false})),result=area('',4),s=status();
